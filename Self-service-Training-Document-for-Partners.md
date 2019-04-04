@@ -1,5 +1,7 @@
 # Self-service Training Document for Partners
 
+# Introduction 
+
 ## TLDR
 
 Facebook's iD (online editor for OpenStreetMap geodata) provides a powerful set of tools for importing our Machine Learned roads. If you have used the public version of iD it will be familiar but we have made some changes that you will want to be aware of. 
@@ -10,29 +12,27 @@ By default, our links will hide feature types that are unrelated to roads, these
 At Facebook, we use our ML (machine learned) data as a starting point but then completely re-edit, fill in the gaps, and correct errors with human editing. Machine learning can do amazing things, but even the best predicted area will always have issues that need a human to fix. 
 
 *A task before editing...*
-
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/task_before_editing.png?raw=true)
-
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/task_before_editing.png?raw=true)
 * ...As you can see, the untouched data will have disconnected ways, gaps in the network, road type inconsistencies, and geometry issues.  The machine has added lints (more on these in a later section) to the pink ways, to serve as errors/warnings to the editor.  The job of human editors is to check the lints and make corrections where required, and to use this ML data as a base and build fully fleshed out, high quality data.*
 
-![test](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/before_and_after.gif?raw=true)
+![test](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/before_and_after.gif?raw=true)
 *A task after editing...*
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/task_after_editing.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/task_after_editing.png?raw=true)
 * ...The completed file will fill out any gaps in the generated data, have a logical hierarchy, and consistent road classifications.  The lints have been resolved, so the pink ways (errors/warnings) are now green verified/corrected). *
 
 # Editing Workflow
 
 1. Tasking Manager - Projects are set up  https://tm.nsosm.com/
 2. User logs into Tasking Manager with their official OSM accounts to choose a project:
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_screenshot.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_screenshot.png?raw=true)
 3. User selects a task by clicking Edit task at random:
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_project.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_project.png?raw=true)
 4. User selects choice of editor (JOSM, iD etc), then clicks Start mapping:
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_edit_with.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_edit_with.png?raw=true)
 
 
 If you would like to Pull FB Roads (Machine Learned roads) for the whole task, you can do so here:
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_pull_fb_roads_link.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_pull_fb_roads_link.png?raw=true)
 
 ## Editing in iD
 
@@ -40,11 +40,11 @@ After clicking Start mapping, iD will automatically open the task in a new tab. 
 
 There are two methods to Pull FB Roads:
 Method A: To pull roads for the entire task: Click the Map Data tab on the right hand panel, and click Pull all FB Roads 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_pull_fb_roads.gif?raw=true)Method B: To pull roads in a selected area:  Click Pull FB Roads button on the top toolbar.  The button will turn blue.  Then select your area by holding shift, and lassoing the desired area with the mouse simultaneously.
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_pull_fb_roads.gif?raw=true)Method B: To pull roads in a selected area:  Click Pull FB Roads button on the top toolbar.  The button will turn blue.  Then select your area by holding shift, and lassoing the desired area with the mouse simultaneously.
 
 Machine learned ways that are available will display immediately:
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_loaded_ml_roads.png?raw=true)If available, you will now have pink and green machine learning ways in your task, ready for human editing! 
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_loaded_ml_roads.png?raw=true)If available, you will now have pink and green machine learning ways in your task, ready for human editing! 
 Click the **Undo** button if you want to return to the state before doing “Pull FB Roads”.
 
 A map editor will typically start in one quadrant and work their way through each square in their task, going through ML roads one by one. They will check the generated highway types for correctness and change as necessary, improve the geometry or connections of the way, and, of course, evaluate if the road is even worth keeping. 
@@ -55,41 +55,41 @@ Marginal tracks are often discarded due to low impact for the amount of work nee
 * Identify the high priority road network 
     * Look for important roads connecting settlements
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_high_priority_road_network.gif?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_high_priority_road_network.gif?raw=true)
 
 * Ensure there are no unnecessary breaks in the network, something like this is ideal (although not always possible!):
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_road_classification.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_road_classification.png?raw=true)
 
 * Adjust road classifications - ensure the tagging structure follows a logical hierarchy:
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_road_classification.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_road_classification.png?raw=true)
 
 * Extend and connect valuable ways, adjust geometry so that it is representative of imagery. 
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_Editing_Geometry.gif?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_Editing_Geometry.gif?raw=true)
 
 * Consider deleting junk roads that are low value and time consuming to correct.  Ways can be deleted individually or using the lasso tool for mass deletion (hold control key while selecting area, then hit 4 to delete).  Don't forget to manually delete the white balloons after removing ways with split points. 
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_Delete_Junk_Ways.gif?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_Delete_Junk_Ways.gif?raw=true)
 
 
 * Split and merge ways using rainbow roads (hotkey 0):
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_rainbow_roads.gif?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_rainbow_roads.gif?raw=true)
 
 
 * Check validations, and resolve where necessary:
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_validation_panel.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_validation_panel.png?raw=true)
 
 * Click Publish to OSM in iD to submit your edits to live OSM:
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_publish_to_osm.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_publish_to_osm.png?raw=true)
 
 * Return to Tasking Manager - Mark task as done:
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_mark_as_done.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_mark_as_done.png?raw=true)
 
 
 # Editing 101
@@ -98,30 +98,30 @@ Marginal tracks are often discarded due to low impact for the amount of work nee
 
 In our iD we display all of our ML roads in green, or pink if there is a lint tag. We restyled most road types from default iD to make them distinct in various ways since color alone was no longer an option.
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_ml_style_sheet.png?raw=true)*The style sheet for ML data.*
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_ml_style_sheet.png?raw=true)*The style sheet for ML data.*
 
 
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_style_sheet.png?raw=true)*The style sheet for pre existing data.*
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_style_sheet.png?raw=true)*The style sheet for pre existing data.*
 
 
 
 Additionally, we developed two style toggles to aid our editing process. The first will turn roads bright blue if they have been touched by an editor. This helps the editor track their progress as they work through their task.
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/Blue_editied_roads_style.gif?raw=true)*Example of “edited roads” style.*
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/Blue_editied_roads_style.gif?raw=true)*Example of “edited roads” style.*
 
 
 
 The second will randomly color our roads in order to show ways that could be better merged or split. Affectionally known as rainbow roads.
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/rainbow_roads.gif?raw=true)**Example of random color or 'rainbow roads' styles.**
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/rainbow_roads.gif?raw=true)**Example of random color or 'rainbow roads' styles.**
 
 
 Also in the realm of styling, we created a grid overlay to break the task down into smaller pieces to also aid in editing. This can be set in whatever size is most comfortable for the user or particular task.  The additional squares are particularly useful for dense tasks.
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/Various_grid_options.gif?raw=true)*Showcase of the various grid options.*
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/Various_grid_options.gif?raw=true)*Showcase of the various grid options.*
 
 
 Our ML prediction layer is also available as a toggle-able overlay. This can be handy while reviewing to ensure that the editor did not trim out any data we consider high value. You might also notice that we can fully turn off the data layer, rather than just wireframes. Another really handy feature to get a full view of the imagery beneath the ways.
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/ML_layer.gif?raw=true)*Example showing the ML layer.*
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/ML_layer.gif?raw=true)*Example showing the ML layer.*
 
 ## Lints
 
@@ -131,11 +131,11 @@ Let's go into excruciating detail!
 
 **lint_disconnected** When a road or cluster of roads does not connect to the greater road network they will get tagged with this lint. Once one of these roads is connected to the network, the tag is automatically removed from all the ways. Our policy is to either connect or delete as we don't want to create a bunch of roads divorced from the rest of the map.
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/lint_disconnected.gif?raw=true)*A small lint_disconnected was missed in the initial editing, but immediately obvious with the lint*
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/lint_disconnected.gif?raw=true)*A small lint_disconnected was missed in the initial editing, but immediately obvious with the lint*
 
 
 **lint_connectExtend** This lint is essentially the "Way end node near other highway" check in JOSM. If one of our generated roads ends near another highway the machine will generate this to let our editors know that a connection might be possible here. These missed connections are often caused by obscuring trees or buildings and are typically confirmable with alternate imagery. Of course, some times the lack of connection is appropriate and in these instances, the way is evaluated and the tag deleted.
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/lint_connectextend.gif?raw=true)*A typical lint_connectExtend*
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/lint_connectextend.gif?raw=true)*A typical lint_connectExtend*
 
 
 **lint_crossWaterway** To speed up the editing process, the machine file will automatically split and add a bridge tag when one of our roads crosses a waterway. This lint tag prompts the editor to first check the validity of the water feature as many are poorly digitized or difficult to see in satellite, then to adjust the automatically created bridge segment to the actual size of the bridge in imagery.
@@ -147,25 +147,25 @@ Editors should verify:
 * Has the water been digitized correctly?  Is the bridge in the correct place?
 * The bridge geometry - the editor usually has to extend so that the way is representative of the imagery.
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/lint_crosswaterway.gif?raw=true)*A typical lint_crossWaterway*
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/lint_crosswaterway.gif?raw=true)*A typical lint_crossWaterway*
 
 
 ## **Validation**
 
 Our version of iD has a number of handy enhancements built in to make it a much more powerful tool than the official version. Most useful to the community at large is our built in validator. This has many of the same checks that JOSM uses, such as overlapping ways and duplicate nodes, and helps prevent errors or poor quality data from ever reaching the live map. Like JOSM, we show a list of validation checks categorized into errors and warnings with errors blocking data upload until they are resolved. Our lint checks are also picked up by this validator as errors, and will block submission.
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_validation_panel2.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_validation_panel2.png?raw=true)
 
 
 
 
 Once the geometry, tagging, and visible lints are cleaned up, the editor will run through the errors and warnings on the validation panel for anything they might have missed:
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/validation_panel.gif?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/validation_panel.gif?raw=true)
 Finally, the editor will zoom out and take a look at the highway tagging structure. Does it look correct? Does it follow a logical hierarchy? 
 
 When the task is complete, the editor will click Publish to OSM.  The edits will become live data!  Then they will return to the tasking manager and Mark task as done.  
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_mark_as_done2.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_mark_as_done2.png?raw=true)
 *Marking done on our internal OSM tasking manager*
 
 
@@ -178,19 +178,19 @@ Our machine is fantastic at digitizing ways, however certain geometry issues req
 **Forced cross streets**
 
 Two T-junctions that are very close together, can sometimes be digitized by the machine as a forced cross street.  
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/Forced_cross_streets.gif?raw=true)*As you can see, these are better represented by two separate junctions. *
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/Forced_cross_streets.gif?raw=true)*As you can see, these are better represented by two separate junctions. *
 
 
 **Y-shaped junctions**
 
 Sometimes the machine may add a node or two on either side of a T-junction.  These nodes are superfluous, and can create a very slight kink in the way. 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/y_shaped_intersections.gif?raw=true)*This one requires a quick fix; simply delete the excessive nodes, to create a perfect T-junction. *
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/y_shaped_intersections.gif?raw=true)*This one requires a quick fix; simply delete the excessive nodes, to create a perfect T-junction. *
 
 
 **Incorrect digitization of roundabouts:**
 
 The machine usually roughly digitizes around roundabouts.  The editor will need to add the finishing touches:
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/roundabout_configuration.gif?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/roundabout_configuration.gif?raw=true)
 * *Simply detach the roundabout from the surrounding ways.  Combine the roundabout's ways, so that is becomes a self intersecting way*
 * *Use the O hotkey to create a perfect circle*
 * *Add the tag junction=roundabout*
@@ -205,7 +205,7 @@ The machine usually roughly digitizes around roundabouts.  The editor will need 
 **False connections caused by alternative imagery misalignment or poorly digitized community ways:**
 
 Where a community user maps using a different imagery source to us, the resulting offset may cause a false connection: 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/false_connection1.png?raw=true)![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/false_connection2.png?raw=true)*The above example shows both poorly digitized community ways and alternative imagery misalignment, contributing to a false connection. *
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/false_connection1.png?raw=true)![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/false_connection2.png?raw=true)*The above example shows both poorly digitized community ways and alternative imagery misalignment, contributing to a false connection. *
 
 
 **False connections on service roads: **
@@ -214,15 +214,15 @@ Properties which are blocked by physical boundaries such as a wall, fence or gat
 
 They are often observed around commercial complexes, temples, schools, hospitals, parks, factories, etc..
 Such boundaries are very hard to see on satellite imageries, and the machine sometimes connects these roads by mistake:
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/false_connection_barrier1.png?raw=true)
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/false_connection_barrier2.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/false_connection_barrier1.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/false_connection_barrier2.png?raw=true)
 *In these examples, the editor will need to crop the way that is causing the false connection. *
 
 
 ### False positives
 
 False positives can be caused when the machine mistakes waterways or buildings or roads. 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/false_positive_over_building.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/false_positive_over_building.png?raw=true)
  *The editor's responsibility is to delete the way, and correct any ways that were connected to it. *
 
 
@@ -230,17 +230,17 @@ False positives can be caused when the machine mistakes waterways or buildings o
 ## Submitting Data
 
 Once the data is ready to get uploaded to OSM, take a last look at the validation panel for any lingering issues. Then zoom out and check the task for completeness and tagging accuracy. When you are ready to proceed press the Publish to OSM button. 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/publish_to_osm.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/publish_to_osm.png?raw=true)
 
 Then leave a changeset comment describing what sort of roads you have added.  On our team we use hashtags to identify our work but it will vary from project to project.
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/changeset_comment.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/changeset_comment.png?raw=true)
 **Note:** for quality control purpose, Facebook iD disables further edits after “Publish to OSM”. You need to refresh the window for any additional manual editing and submission.
 
 
 ## Resolving Conflicts
 
 Facebook iD supports a more flexible conflict handler so when conflicts do arise we can handle them in a painless manner. Rather than simply having to choose between my version or theirs; we have the option to keep both sets of edits and intelligently merge the changes.
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/conflicts.png?raw=true)*The enhanced conflict screen. Keep both is almost always the best choice.*
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/conflicts.png?raw=true)*The enhanced conflict screen. Keep both is almost always the best choice.*
 
 
 # Other special features on Facebook iD
@@ -249,10 +249,10 @@ Facebook iD supports a more flexible conflict handler so when conflicts do arise
 
 This is controlled by URL parameter `&read_only=true`. Under the read-only mode, users can only investigate the data; the “Save” and “Publish” buttons will all be disabled. Users can check whether iD is in read-only mode through the Publish button and the red “R” circle at the lower right corner of the window.
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/read_only1.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/read_only1.png?raw=true)
 *Disabled “Save” and “Publish” buttons.*
 
-![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/read_only2.png?raw=true)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/read_only2.png?raw=true)
 *Red “R” circle indicating read-only mode.*
 
 ## Focus-on-road mode
