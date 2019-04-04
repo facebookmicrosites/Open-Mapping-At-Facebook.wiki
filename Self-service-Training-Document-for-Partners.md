@@ -1,7 +1,5 @@
 # Self-service Training Document for Partners
 
-# Introduction 
-
 ## TLDR
 
 Facebook's iD (online editor for OpenStreetMap geodata) provides a powerful set of tools for importing our Machine Learned roads. If you have used the public version of iD it will be familiar but we have made some changes that you will want to be aware of. 
