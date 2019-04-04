@@ -4,21 +4,23 @@
 
 ## TLDR
 
-Facebook's iD (online editor for OpenStreetMap geodata?raw=true) provides a powerful set of tools for importing our Machine Learned roads. If you have used the public version of iD it will be familiar but we have made some changes that you will want to be aware of. 
+Facebook's iD (online editor for OpenStreetMap geodata) provides a powerful set of tools for importing our Machine Learned roads. If you have used the public version of iD it will be familiar but we have made some changes that you will want to be aware of. 
 By default, our links will hide feature types that are unrelated to roads, these can be turned back on if needed in the map data side panel. The road styles are all different to allow for Machine Learned roads to be differentiated from pre existing ways which we will elaborate below. A validation panel has been added with checks, some of which will block submission until resolved. 
 
 ## iD Task - before and after
 
-At Facebook, we use our ML (machine learned?raw=true) data as a starting point but then completely re-edit, fill in the gaps, and correct errors with human editing. Machine learning can do amazing things, but even the best predicted area will always have issues that need a human to fix. 
+At Facebook, we use our ML (machine learned) data as a starting point but then completely re-edit, fill in the gaps, and correct errors with human editing. Machine learning can do amazing things, but even the best predicted area will always have issues that need a human to fix. 
 
 *A task before editing...*
+
 ![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/task_before_editing.png?raw=true)
-* ...As you can see, the untouched data will have disconnected ways, gaps in the network, road type inconsistencies, and geometry issues.  The machine has added lints (more on these in a later section?raw=true) to the pink ways, to serve as errors/warnings to the editor.  The job of human editors is to check the lints and make corrections where required, and to use this ML data as a base and build fully fleshed out, high quality data.*
+
+* ...As you can see, the untouched data will have disconnected ways, gaps in the network, road type inconsistencies, and geometry issues.  The machine has added lints (more on these in a later section) to the pink ways, to serve as errors/warnings to the editor.  The job of human editors is to check the lints and make corrections where required, and to use this ML data as a base and build fully fleshed out, high quality data.*
 
 ![test](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/before_and_after.gif?raw=true)
 *A task after editing...*
 ![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/task_after_editing.png?raw=true)
-* ...The completed file will fill out any gaps in the generated data, have a logical hierarchy, and consistent road classifications.  The lints have been resolved, so the pink ways (errors/warnings?raw=true) are now green verified/corrected?raw=true). *
+* ...The completed file will fill out any gaps in the generated data, have a logical hierarchy, and consistent road classifications.  The lints have been resolved, so the pink ways (errors/warnings) are now green verified/corrected). *
 
 # Editing Workflow
 
@@ -27,11 +29,11 @@ At Facebook, we use our ML (machine learned?raw=true) data as a starting point b
 ![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_screenshot.png?raw=true)
 3. User selects a task by clicking Edit task at random:
 ![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_project.png?raw=true)
-4. User selects choice of editor (JOSM, iD etc?raw=true), then clicks Start mapping:
+4. User selects choice of editor (JOSM, iD etc), then clicks Start mapping:
 ![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_edit_with.png?raw=true)
 
 
-If you would like to Pull FB Roads (Machine Learned roads?raw=true) for the whole task, you can do so here:
+If you would like to Pull FB Roads (Machine Learned roads) for the whole task, you can do so here:
 ![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_pull_fb_roads_link.png?raw=true)
 
 ## Editing in iD
@@ -57,7 +59,7 @@ Marginal tracks are often discarded due to low impact for the amount of work nee
 
 ![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_high_priority_road_network.gif?raw=true)
 
-* Ensure there are no unnecessary breaks in the network, something like this is ideal (although not always possible!?raw=true):
+* Ensure there are no unnecessary breaks in the network, something like this is ideal (although not always possible!):
 
 ![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_road_classification.png?raw=true)
 
@@ -69,12 +71,12 @@ Marginal tracks are often discarded due to low impact for the amount of work nee
 
 ![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_Editing_Geometry.gif?raw=true)
 
-* Consider deleting junk roads that are low value and time consuming to correct.  Ways can be deleted individually or using the lasso tool for mass deletion (hold control key while selecting area, then hit 4 to delete?raw=true).  Don't forget to manually delete the white balloons after removing ways with split points. 
+* Consider deleting junk roads that are low value and time consuming to correct.  Ways can be deleted individually or using the lasso tool for mass deletion (hold control key while selecting area, then hit 4 to delete).  Don't forget to manually delete the white balloons after removing ways with split points. 
 
 ![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_Delete_Junk_Ways.gif?raw=true)
 
 
-* Split and merge ways using rainbow roads (hotkey 0?raw=true):
+* Split and merge ways using rainbow roads (hotkey 0):
 
 ![](https://raw.github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/id_rainbow_roads.gif?raw=true)
 
@@ -261,11 +263,11 @@ We support this mode for better performance when mappers focus on editing roads.
 
 ## Customizable OSM API server
 
-To help with testing and mapper training, we support a `&osm_server_id=` URL parameter to point ID to a custom OSM API server for data loading and submission. With the custom OSM API server, mappers can practice the end-to-end mapping workflow without messing up with the official OSM server (and the data on it?raw=true).
+To help with testing and mapper training, we support a `&osm_server_id=` URL parameter to point ID to a custom OSM API server for data loading and submission. With the custom OSM API server, mappers can practice the end-to-end mapping workflow without messing up with the official OSM server (and the data on it).
 
 ## Remove import=true tag
 
-Our road styles in the **Editing 101 | Styling** section above relies on the *source=digitalglobe *and *import=true* tags on the ML roads, and these tags are also automatically added to manually created roads to keep the styles in effect. However, if your team is not working on an **import** project (e.g. you're only mapping a focused area with the help of “Pull FB Roads” button?raw=true), you can add `&discard_import_tag=true` to the iD URL, so that roads submitted to OSM will not have the *import=true* tag.
+Our road styles in the **Editing 101 | Styling** section above relies on the *source=digitalglobe *and *import=true* tags on the ML roads, and these tags are also automatically added to manually created roads to keep the styles in effect. However, if your team is not working on an **import** project (e.g. you're only mapping a focused area with the help of “Pull FB Roads” button), you can add `&discard_import_tag=true` to the iD URL, so that roads submitted to OSM will not have the *import=true* tag.
 
 ## Disabled restoration
 
