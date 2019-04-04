@@ -1,4 +1,4 @@
-# Self service Training Document for Partners
+# Self Service Training Document for Partners
 
 # TLDR
 
