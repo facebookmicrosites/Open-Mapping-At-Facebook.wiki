@@ -1,6 +1,4 @@
 
-## Hot Key Shortcuts 
-
 Here are  specific hot keys to help make the editing process more efficient and can be used both on Mac and PC:
 
 
