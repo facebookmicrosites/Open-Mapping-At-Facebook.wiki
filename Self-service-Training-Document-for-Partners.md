@@ -1,13 +1,35 @@
-# Self-service Training Document for Partners
-
-# Introduction 
-
-## TLDR
+# TLDR
 
 Facebook's iD (online editor for OpenStreetMap geodata) provides a powerful set of tools for importing our Machine Learned roads. If you have used the public version of iD it will be familiar but we have made some changes that you will want to be aware of. 
 By default, our links will hide feature types that are unrelated to roads, these can be turned back on if needed in the map data side panel. The road styles are all different to allow for Machine Learned roads to be differentiated from pre existing ways which we will elaborate below. A validation panel has been added with checks, some of which will block submission until resolved. 
 
-## iD Task - before and after
+### Table of Contents
+- [TLDR](#tldr)
+- [Editing](#editing)
+	- [Tasks - before and after](#tasks-before-and-after)
+	- [Editing Workflow](#editing-workflow)
+	- [Editing in iD](#editing-in-id)
+	- [Styling](#styling)
+	- [Lints](#lints)
+	- [Validation](#validation)
+	- [Fixes Requiring Human Judgement](#fixes-requiring-human-judgement)
+		- [Incorrect junction configuration](#incorrect-junction-configuration)
+		- [False connections](#false-connections)
+		- [False positives](#false-positives)
+	- [Submitting Data](#submitting-data)
+	- [Resolving Conflicts](#resolving-conflicts)
+- [Other special features on Facebook iD](#other-special-features-on-facebook-id)
+	- [Read-only mode](#read-only-mode)
+	- [Focus-on-road mode](#focus-on-road-mode)
+	- [Customizable OSM API server](#customizable-osm-api-server)
+	- [Remove import=true tag](#remove-importtrue-tag)
+	- [Disabled restoration](#disabled-restoration)
+	- [Glossary](#glossary)
+- [Additional Resources](#additional-resources)
+
+
+# Editing
+## Tasks - before and after
 
 At Facebook, we use our ML (machine learned) data as a starting point but then completely re-edit, fill in the gaps, and correct errors with human editing. Machine learning can do amazing things, but even the best predicted area will always have issues that need a human to fix. 
 
@@ -20,7 +42,7 @@ At Facebook, we use our ML (machine learned) data as a starting point but then c
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/task_after_editing.png?raw=true)
 * ...The completed file will fill out any gaps in the generated data, have a logical hierarchy, and consistent road classifications.  The lints have been resolved, so the pink ways (errors/warnings) are now green verified/corrected). *
 
-# Editing Workflow
+## Editing Workflow
 
 1. Tasking Manager - Projects are set up  https://tm.nsosm.com/
 2. User logs into Tasking Manager with their official OSM accounts to choose a project:
@@ -92,7 +114,6 @@ Marginal tracks are often discarded due to low impact for the amount of work nee
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_mark_as_done.png?raw=true)
 
 
-# Editing 101
 
 ## Styling
 
@@ -150,7 +171,7 @@ Editors should verify:
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/lint_crosswaterway.gif?raw=true)*A typical lint_crossWaterway*
 
 
-## **Validation**
+## Validation
 
 Our version of iD has a number of handy enhancements built in to make it a much more powerful tool than the official version. Most useful to the community at large is our built in validator. This has many of the same checks that JOSM uses, such as overlapping ways and duplicate nodes, and helps prevent errors or poor quality data from ever reaching the live map. Like JOSM, we show a list of validation checks categorized into errors and warnings with errors blocking data upload until they are resolved. Our lint checks are also picked up by this validator as errors, and will block submission.
 
@@ -278,8 +299,6 @@ To make iD faster, we disabled the “restoring edits from closed window” func
 **Tasking Manager** - is a tool that coordinates many people mapping a specific geographic area in OpenStreetMap.
 
 **OSM** - OpenStreetMap is an open source crowdsourced mapping project, with user friendly tools made by the community, to guide mappers to add to the map.
-
-* * *
 
 # Additional Resources
 
