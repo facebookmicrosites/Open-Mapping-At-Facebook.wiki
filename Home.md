@@ -194,9 +194,9 @@ RapiD will now appear as an option in the editor drop down list.
 
 # Additional Resources
 
-https://wiki.openstreetmap.org/wiki/Glossary
-https://www.openstreetmap.org/user/Jeff%20Underwood/diary/46903
-https://wiki.openstreetmap.org/wiki/Key:highway
-https://wiki.openstreetmap.org/wiki/AI-Assisted_Road_Tracing
-[Drishtie Patel speaking at State of the Map, Detroit](https://www.youtube.com/watch?v=Pa05L_vuLZA&index=20&list=PLqjPa29lMiE08hjyWGcyNoCva4Str7XLk&t=0s&app=desktop)
+* https://wiki.openstreetmap.org/wiki/Glossary
+* https://www.openstreetmap.org/user/Jeff%20Underwood/diary/46903
+* https://wiki.openstreetmap.org/wiki/Key:highway
+* https://wiki.openstreetmap.org/wiki/AI-Assisted_Road_Tracing
+* [Drishtie Patel speaking at State of the Map, Detroit](https://www.youtube.com/watch?v=Pa05L_vuLZA&index=20&list=PLqjPa29lMiE08hjyWGcyNoCva4Str7XLk&t=0s&app=desktop)
 
