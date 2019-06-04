@@ -19,6 +19,7 @@
     + [Short duplicate way](#short-duplicate-way)
     + [Roads duplicating railroads](#roads-duplicating-railroads)
     + [Y shaped intersections](#y-shaped-intersections)
+    + [Suggested Road type Tagging](#suggested-road-type-tagging)
   * [Other special features on RapiD](#other-special-features-on-rapid)
     + [Source=digitalglobe](#source-digitalglobe)
     + [Facebook's Map with AI - Maxar imagery](#facebook-s-map-with-ai---maxar-imagery)
@@ -166,6 +167,12 @@ We are still hammering out some of the bugs in our road vectorization during thi
 ### Y shaped intersections
 
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/bugs4.png)
+
+### Suggested Road type Tagging
+
+Automated road type tagging is still a work in progress. We are actively working to improve our predictions for it though.
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/road_tagging.png)
+
 ## Other special features on RapiD
 
 ### Source=digitalglobe
