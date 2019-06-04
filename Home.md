@@ -171,7 +171,7 @@ We are still hammering out some of the bugs in our road vectorization during thi
 ### Suggested Road type Tagging
 
 Automated road type tagging is still a work in progress. We are actively working to improve our predictions for it though.
-![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/road_tagging.png)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/road_tagging.png)
 
 ## Other special features on RapiD
 
