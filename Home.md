@@ -52,7 +52,7 @@ RapiD is Facebook's fork of the iD editor with a set of enhanced features includ
 
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/RapiD.png)
 To use RapiD, a mapper selects a road then clicks “Use This Feature” or uses the hotkey “A” to bring the predicted way onto the map. Until the feature is brought into the map in this way, it is not editable. From there the feature is like any other newly digitized road and can be altered and tagged. The initial generated data is often in a high quality state but it may need further work to bring it up to a finished quality. 
-![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/image/add_ML_road.gif)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/add_ML_road.gif)
 If a mapper decides they don't want to use the predicted road they can mark “Remove This Feature” or hotkey “D” to make it disappear. 
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/remove_ml_road.gif)
 You can also add and remove roads even faster if you hold down “A” or “D” and then click on the magenta road.
