@@ -52,11 +52,13 @@ RapiD is Facebook's fork of the iD editor with a set of enhanced features includ
 
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/RapiD.png)
 To use RapiD, a mapper selects a road then clicks “Use This Feature” or uses the hotkey “A” to bring the predicted way onto the map. Until the feature is brought into the map in this way, it is not editable. From there the feature is like any other newly digitized road and can be altered and tagged. The initial generated data is often in a high quality state but it may need further work to bring it up to a finished quality. 
-![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/image]
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/image/add_ML_road.gif)
 If a mapper decides they don't want to use the predicted road they can mark “Remove This Feature” or hotkey “D” to make it disappear. 
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/remove_ml_road.gif)
+You can also add and remove roads even faster if you hold down “A” or “D” and then click on the magenta road.
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/fast_add.gif)
 To aid in tagging these newly created roads correctly, we have added the hotkey “Shift + C” to cycle through the most common road tags.
-![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/image]
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/image/tagging.gif)
 With the hotkey “Shift + R” the RapiD Assist layer can be turned off and “U” will turn off normal OSM data. This will allow a mapper to see the background imagery in order to validate the data.
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/turn_off_ML_and_data.gif)
 
