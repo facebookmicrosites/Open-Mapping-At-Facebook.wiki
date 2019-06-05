@@ -117,7 +117,7 @@ We use the “Facebook's Map With AI - Maxar Imagery” an imagery layer to gene
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/alignment_false_connection1.png)With Facebook's Map With AI - Maxar Imagery
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/alignment_false_connection2.png)*With DigitalGlobe Standard*
 
-**False connections through physical barriers: **
+**False connections through physical barriers:**
 
 Sometimes the ML may make a connection through an area that is blocked by physical boundaries such as a wall, fence or even building occasionally.
 
