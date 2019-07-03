@@ -54,6 +54,11 @@
 | Teesta      | VLD124   | Mapper    | https://www.openstreetmap.org/user/VLD124 |
 | Gunapati    | VLD126   | Mapper    | https://www.openstreetmap.org/user/VLD126 |
 | Nayani      | VLD127   | Validator | https://www.openstreetmap.org/user/VLD127 |
+| Shyam       | VLD128   | Mapper    | https://www.openstreetmap.org/user/VLD128 |
+| Sreeram     | VLD129   | Mapper    | https://www.openstreetmap.org/user/VLD129 |
+| Srinivas    | VLD130   | Mapper    | https://www.openstreetmap.org/user/VLD130 |
+| Chittipolu  | VLD131   | Mapper    | https://www.openstreetmap.org/user/VLD131 |
+| Mahesh      | VLD132   | Mapper    | https://www.openstreetmap.org/user/VLD132 |
 
 ## Subcontracted Teams
 | Name       | Username                       | Role      | Link                                                                  |
