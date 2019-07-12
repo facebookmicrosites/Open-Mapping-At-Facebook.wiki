@@ -60,7 +60,7 @@
 | Chittipolu  | VLD131   | Mapper    | https://www.openstreetmap.org/user/VLD131 |
 | Mahesh      | VLD132   | Mapper    | https://www.openstreetmap.org/user/VLD132 |
 
-## Subcontracted Teams
+## International Teams
 | Name       | Username                       | Role      | Link                                                                  |
 |------------|--------------------------------|-----------|-----------------------------------------------------------------------|
 | Wulan      | Wulan IRM-RV                   | Team Lead | https://www.openstreetmap.org/user/Wulan%20IRM-RV                     |
