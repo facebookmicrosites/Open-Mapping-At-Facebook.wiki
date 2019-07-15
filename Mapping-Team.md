@@ -59,10 +59,6 @@
 | Srinivas    | VLD130   | Mapper    | https://www.openstreetmap.org/user/VLD130 |
 | Chittipolu  | VLD131   | Mapper    | https://www.openstreetmap.org/user/VLD131 |
 | Mahesh      | VLD132   | Mapper    | https://www.openstreetmap.org/user/VLD132 |
-
-## International Teams
-| Name       | Username                       | Role      | Link                                                                  |
-|------------|--------------------------------|-----------|-----------------------------------------------------------------------|
 | Wulan      | Wulan IRM-RV                   | Team Lead | https://www.openstreetmap.org/user/Wulan%20IRM-RV                     |
 | Adiatma    | Adiatma IRM-RV                 | QA        | https://www.openstreetmap.org/user/Adiatma%20IRM-RV                   |
 | Hanif      | Hanif IRM-RV                   | QA        | https://www.openstreetmap.org/user/Hanif%20IRM-RV                     |
