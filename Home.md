@@ -59,7 +59,7 @@ You can also add and remove roads even faster if you hold down “A” or “D�
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/fast_add.gif)
 To aid in tagging these newly created roads correctly, we have added the hotkey “Shift + C” to cycle through the most common road tags.
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/image/tagging.gif)
-With the hotkey “Shift + R” the RapiD Assist layer can be turned off and “U” will turn off normal OSM data. This will allow a mapper to see the background imagery in order to validate the data.
+With the hotkey “Shift + R” the RapiD Assist layer can be turned off and “Option + W” will turn off normal OSM data. This will allow a mapper to see the background imagery in order to validate the data.
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/turn_off_ML_and_data.gif)
 
 Additionally, we developed a style toggle to aid in the editing process. When the hotkey “G” is pressed, any modified part of a pre-existing road will turn green. This will also highlight any newly added roads (through either manual editing or the magenta layer) as green.
@@ -148,23 +148,10 @@ Then leave a changeset comment describing what sort of roads you have added.
 |Add ML feature	|A	|
 |Remove ML feature	|D	|
 |Highlight edited ways	|G	|
-|Turn off OSM data	|U	|
 
 ## Known Data Issues
 
-We are still hammering out some of the bugs in our road vectorization during this soft launch. There is no need to report these specific issues as we are already aware and working on them. If you find different bugs or data issues please feel free to report them. 
-
-### V shaped way
-
-![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/bugs1.png)
-
-### Short duplicate way
-
-![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/bugs2.png)
-
-### Roads duplicating railroads
-
-![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/bugs3.png)
+We are constantly improving our generated roads but there are some current limitations listed below. If you find different bugs or data issues not listed please feel free to report them. 
 
 ### Y shaped intersections
 
