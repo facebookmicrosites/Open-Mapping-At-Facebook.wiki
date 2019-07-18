@@ -76,7 +76,7 @@ Short road checks look for roads that may need extension or deletion.
 
 ### Disconnected Roads
 
-We have enhanced the disconnected road check to check when a newly added cluster of roads is disconnected from the already existing road network whereas previously it just looked for single disconnected roads.
+We have enhanced the disconnected road check to check when a newly added cluster of roads is disconnected from the already existing road network whereas previously it just looked for single disconnected roads. Sometimes while working in an unmapped area, there will not be pre existing roads and this warning will not be fixable.
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/Isolated_clusters_check.png)
 
 ### Extra nodes near connection
