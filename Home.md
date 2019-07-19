@@ -1,4 +1,4 @@
-# Self-service Training Document for Partners
+# Map With AI Self-service Training Document
 
 ### Table of Contents
 - [For Mappers](#for-mappers)
