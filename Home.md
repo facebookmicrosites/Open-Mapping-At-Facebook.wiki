@@ -207,6 +207,7 @@ RapiD will now appear as an option in the editor drop down list.
 
 * [Glossary of OSM terms](https://wiki.openstreetmap.org/wiki/Glossary)
 * [OSM Highway Tagging Wiki](https://wiki.openstreetmap.org/wiki/Key:highway)
+* ("The Maps Team at Facebook is excited to announce RapiD Editor Partner Testing" OSM diary)[https://www.openstreetmap.org/user/DrishT/diary/368711](
 * ["So how does the Facebook's AI Assisted Road Import Process work?" OSM diary](https://www.openstreetmap.org/user/Jeff%20Underwood/diary/46903)
 * [AI Assisted Road Tracing Wiki](https://wiki.openstreetmap.org/wiki/AI-Assisted_Road_Tracing)
 * [Drishtie Patel speaking at State of the Map, Detroit](https://www.youtube.com/watch?v=Pa05L_vuLZA&index=20&list=PLqjPa29lMiE08hjyWGcyNoCva4Str7XLk&t=0s&app=desktop)
