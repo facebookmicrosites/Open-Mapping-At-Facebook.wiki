@@ -1,5 +1,5 @@
 
-# General Questions about Map With AI
+## General Questions about Map With AI
 **What is Map with AI?**
 
 “Map With AI” is a service designed for helping the OpenStreetMap (OSM) community. By facilitating mappers with AI-generated features through the RapiD Editor, it helps achieve faster mapping speed and higher data quality. It is publicly available at https://mapwith.ai.
@@ -46,7 +46,7 @@ We can take advantage of this technology to aid communities around the world in 
 
 For example, in August of 2018, Kerala, India experienced a severe flooding event that covered much of the state and affected millions. To aid in the response, the local OSM community reached out to Facebook for assistance mapping out missing roads in the affected areas using our machine learned data. Within a few days of getting the data prepared, the team of 34 mappers from Facebook was able to import over 21500 roads into the map.
 
-# Questions about AI-generated Roads and RapiD Usage
+## Questions about AI-generated Roads and RapiD Usage
 **How can I track RapiD changesets?**
 
 All RapiD changesets will include the tag “created_by - RapiD 0.9.0” (or current version number) and assuming the default imagery isn’t changed “imagery_used - Facebook's Map With AI - Maxar Imagery”.
