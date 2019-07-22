@@ -190,9 +190,11 @@ We have made the imagery used in the creation of this data available as a layer.
 
 # For Project Managers
 
+RapiD is currently available at the [Assisted Mapping for Good Tasking Manager](https://tasks-assisted.hotosm.org/)
+
 ## Add RapiD to a Tasking Manager project
 
-After you create a project, you can add RapiD to the list of permitted mappers:
+After you create a project, you can add RapiD to the list of permitted editors:
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/project_managers1.png)
 
 In the **Settings** menu you can add RapiD for the mapping stage and the validation stage independently:
