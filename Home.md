@@ -17,6 +17,8 @@
   * [Known Data Issues](#known-data-issues)
     + [Y shaped intersections](#y-shaped-intersections)
     + [Suggested Road type Tagging](#suggested-road-type-tagging)
+    + [Tile edge connections](#tile-edge-connections)
+    + [Straight Road Kinks](#straight-road-kinks)
   * [Other special features on RapiD](#other-special-features-on-rapid)
     + [Source=digitalglobe](#source-digitalglobe)
     + [Facebook's Map with AI - Maxar imagery](#facebook-s-map-with-ai---maxar-imagery)
@@ -153,6 +155,16 @@ We are constantly improving our generated roads but there are some current limit
 ### Y shaped intersections
 
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/bugs4.png)
+
+### Tile edge connections
+AI roads are created from tiled imagery and then stitched together in post processing. At these tile borders, drawn in blue for illustration purposes but not visible normally, you may find rows of segments that are connected but not merged or the two segments may not properly connect at all sometimes.
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tile_edge1.png)
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tile_edge2.png)
+
+### Straight road kinks
+Occasionally, a straight road might generate with some extra nodes that require straightening. This is especially likely on wider roads.
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/straight_road_kink.png)
+
 
 ### Suggested Road type Tagging
 
