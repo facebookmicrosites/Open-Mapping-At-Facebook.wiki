@@ -1,4 +1,3 @@
-## Mapping Team
 | Name        | Username | Role      | Link                                      |
 |-------------|----------|-----------|-------------------------------------------|
 | Zvone       | RVR001   | Validator | https://www.openstreetmap.org/user/RVR001 |
