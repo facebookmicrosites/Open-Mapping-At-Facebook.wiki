@@ -19,6 +19,7 @@
     + [Suggested Road type Tagging](#suggested-road-type-tagging)
     + [Tile edge connections](#tile-edge-connections)
     + [Straight Road Kinks](#straight-road-kinks)
+    + [Wide road issues](#wide-road-issues)
   * [Other special features on RapiD](#other-special-features-on-rapid)
     + [Source=digitalglobe](#source-digitalglobe)
     + [Facebook's Map with AI - Maxar imagery](#facebook-s-map-with-ai---maxar-imagery)
@@ -162,9 +163,12 @@ AI roads are created from tiled imagery and then stitched together in post proce
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tile_edge2.png)
 
 ### Straight road kinks
-Occasionally, a straight road might generate with some extra nodes that require straightening. This is especially likely on wider roads.
+Occasionally, a straight road might generate with some extra nodes that require straightening.
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/straight_road_kink.png)
 
+### Wide road issues
+Wide roads may cause data errors such as circles or false connections between parallel lanes.
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/wide_road_issue.png)
 
 ### Suggested Road type Tagging
 
