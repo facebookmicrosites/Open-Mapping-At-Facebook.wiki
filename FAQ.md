@@ -47,6 +47,11 @@ We can take advantage of this technology to aid communities around the world in 
 For example, in August of 2018, Kerala, India experienced a severe flooding event that covered much of the state and affected millions. To aid in the response, the local OSM community reached out to Facebook for assistance mapping out missing roads in the affected areas using our machine learned data. Within a few days of getting the data prepared, the team of 34 mappers from Facebook was able to import over 21500 roads into the map.
 
 ## Questions about AI-generated Roads and RapiD Usage
+
+**The map and AI roads are not loading for me on Firefox. Is there a workaround?**
+
+We have received a couple of reports for such issue and found it could be related to some ad blockers on Firefox. See [here](https://github.com/facebookincubator/RapiD/issues/5) for a possible workaround.
+
 **How can I track RapiD changesets?**
 
 All RapiD changesets will include the tag “created_by - RapiD 0.9.0” (or current version number) and assuming the default imagery isn’t changed “imagery_used - Facebook's Map With AI - Maxar Imagery”.
