@@ -26,7 +26,7 @@ Using artificial intelligence it predicts features on high-resolution satellite 
 
 **In which countries is Map With AI available?**
 
-We currently have data available in Afghanistan, Bangladesh, Indonesia, Mexico, Nigeria, Tanzania, and Uganda and we are working on adding more data in other countries.
+Check [Available Countries](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/wiki/Available-Countries) for our currently supported areas.
 
 **Has anyone outside of Facebook tried or tested Map With AI?**
 
