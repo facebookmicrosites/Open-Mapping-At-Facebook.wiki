@@ -10,3 +10,5 @@
 | Malaysia      | 07/23/2019   |
 | Philippines   | 07/31/2019   |
 | USA           | 08/09/2019   |
+| Ethiopia      | 08/16/2019   |
+| Mozambique    | 08/16/2019   |
