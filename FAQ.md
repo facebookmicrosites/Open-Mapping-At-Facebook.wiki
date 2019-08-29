@@ -1,46 +1,46 @@
 
 ## General Questions about Map With AI
-**What is Map with AI?**
+**1. What is Map with AI?**
 
 “Map With AI” is a service designed for helping the OpenStreetMap (OSM) community. By facilitating mappers with AI-generated features through the RapiD Editor, it helps achieve faster mapping speed and higher data quality. It is publicly available at https://mapwith.ai.
 
-**Who can use it?**
+**2. Who can use it?**
 
 The https://mapwith.ai website is open to everyone. However, users do need to have an official OSM account to use our tools and follow the OSM mapping guidelines when contributing to OSM.
 
-**Where can the OSM community go to access the tool?**
+**3. Where can the OSM community go to access the tool?**
 
 You can access the RapiD editor though the “Start Mapping” links at https://mapwith.ai/.
 
-**What is RapiD Editor?**
+**4. What is RapiD Editor?**
 
 Thousands of mappers use a tool called the iD editor to add features to OpenStreetMap worldwide. Facebook's World.AI team has taken this popular map editing tool and enhanced it. The new tool, RapiD Editor, helps mappers map more efficiently by providing roads auto-detected from satellite imagery and includes additional data integrity checks to ensure the quality of new map edits.
 
-**Why does facebook develop the RapiD editor while there is already the iD editor avaiable to the community?**
+**5. Why does facebook develop the RapiD editor while there is already the iD editor avaiable to the community?**
 
 The RapiD editor is simply an enhancement of the current iD tool, so the user experience will be the same with added road-mapping features and integrity checks.
 
-**How does Map with AI work?**
+**6. How does Map with AI work?**
 
 Using artificial intelligence it predicts features on high-resolution satellite imagery, then they get populated in our RapiD map editing tool.
 
-**In which countries is Map With AI available?**
+**7. In which countries is Map With AI available?**
 
 Check [Available Countries](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/wiki/Available-Countries) for our currently supported areas.
 
-**Has anyone outside of Facebook tried or tested Map With AI?**
+**8. Has anyone outside of Facebook tried or tested Map With AI?**
 
 Yes, we have been testing with partners for months to gather feedback and fix bugs.
 
-**Are there any limitations with AI?**
+**9. Are there any limitations with AI?**
 
 While AI is efficient and continues to improve, human mappers are essential to review and manually input anything missed. However, we are excited by the possibilities of AI for tackling challenges in the future such as assigning tags according to OSM region-specific guidelines or building OSM relations for complex features.
 
-**Is human validating required for adding roads to OSM?**
+**10. Is human validating required for adding roads to OSM?**
 
 Yes, every single road from the AI output will be added only after human validation. Mappers must manually select a road to OSM from the RapiD layer so every road will receive human attention. Our additional validation checks then help to ensure that common data errors from our RapiD roads are flagged for the editor to fix.
 
-**How can Map with AI improve road mapping for certain communities?**
+**11. How can Map with AI improve road mapping for certain communities?**
 
 We can take advantage of this technology to aid communities around the world in disaster response areas and where people are still unconnected.
 
@@ -48,51 +48,51 @@ For example, in August of 2018, Kerala, India experienced a severe flooding even
 
 ## Questions about AI-generated Roads and RapiD Usage
 
-**The map and AI roads are not loading for me on Firefox. Is there a workaround?**
+**1. The map and AI roads are not loading for me on Firefox. Is there a workaround?**
 
 We have received a couple of reports for such issue and found it could be related to some ad blockers on Firefox. See [here](https://github.com/facebookincubator/RapiD/issues/5) for a possible workaround.
 
-**How can I track RapiD changesets?**
+**2. How can I track RapiD changesets?**
 
 All RapiD changesets will include the tag “created_by - RapiD 0.9.0” (or current version number) and assuming the default imagery isn’t changed “imagery_used - Facebook's Map With AI - Maxar Imagery”.
 
-**Why do you put a “source” tag on every AI-generated road?**
+**3. Why do you put a “source” tag on every AI-generated road?**
 
 We have been asked by community members before to identify data coming from Facebook services in finer granularity than changeset, so we decided to also tag every AI-generated road. This can be helpful in some cases; e.g. when a RapiD changeset contains both AI-generated roads and manual changes on other map features.
 
-**Is all RapiD data open source?**
+**4. Is all RapiD data open source?**
 
 All data provided through RapiD is open source under the MIT license.
 
-**Why are certain segments picked up and others are not?**
+**5. Why are certain segments picked up and others are not?**
 
 There are many reasons that RapiD can fail to pick up a road. Sometimes the area is obscured or may just look different from what the AI has seen before so it isn’t picked up by the machine. Other times, the post processing of the raw predictions into RapiD data can fail or have bugs. We are actively working on both issues but it is a difficult problem to solve completely.
 
-**How will you ensure that people do not just bulk upload data?**
+**6. How will you ensure that people do not just bulk upload data?**
 
 The quality of the mapping contributions is a major priority; this is why we have the validation panel to inform the user about potential issues, and the list of the checks could be expanded in the future. We are also making sure that accidental “bulk” uploads are impossible – the user has to manually select the roads one-by-one from the magenta layer and click “use this feature” in order to start working with it. Additionally, when users access RapiD directly without going through a managed project in HOT Tasking Manager, we only allow 50 AI-generated roads to be added in each mapping session to keep changesets a reasonable size.
 
-**Will you offer JOSM support?**
+**7. Will you offer JOSM support?**
 
 We are considering supporting JOSM in the future, but for now are focusing on improving RapiD.
 
-**Have you addressed imagery offsets?**
+**8. Have you addressed imagery offsets?**
 
 Imagery offsets are a hard problem to address. Our current approach is to minimize any change to the existing OSM data, so our algorithms behave very similarly to what the human user would do – generate the roads for a particular satellite image layer, and merge it with the existing data. We encourage RapiD users to use the existing OSM data and available GPX data to ensure proper alignment when mapping.
 
-**How are you deciding the types (highway tags) for RapiD added roads?**
+**9. How are you deciding the types (highway tags) for RapiD added roads?**
 
 We are using similar AI methods used for detecting roads in order to predict highway tags. However tagging is a much harder problem to solve than road identification so editors may need to change the suggested tag upon adding the RapiD road. We are actively working on making the predictions better, but the fundamental complexity of the problem is compounded by road tagging being different depending on the locality.
 
-**How does connection creation logic work in RapiD? why are some connections not created automatically?**
+**10. How does connection creation logic work in RapiD? why are some connections not created automatically?**
 
 RapiD has some automatic connection logic built in, but tries to be conservative when a pre-existing or AI-generated road has been moved manually compared to the original predicted connection location. The crossing-way validation check will be able to catch the missed connections and suggest possible fixes to the user.
 
-**Why does RapiD crop roads at task boundaries? Are you concerned about the risk of creating disconnected ways?**
+**11. Why does RapiD crop roads at task boundaries? Are you concerned about the risk of creating disconnected ways?**
 
 We believe this is a general problem when working on tiled mapping tasks. We learnt from the community that when working on tasks on HOT Tasking Manager, a general guideline for the mappers is to draw roads up to the task boundary to avoid creating dupes across tasks, so RapiD is designed to align with this guideline. When the user is working on the neighbor task later, the close-node check or crossing-way check will have a chance to catch the disconnected ways and help the user fix them.
 
-**Compared to iD, what are the extra validation checks that you have built into RapiD?**
+**12. Compared to iD, what are the extra validation checks that you have built into RapiD?**
 
 Some validation checks that we started from RapiD have already been contributed and merged into iD, e.g. detection for island of disconnected roads and close nodes on roads. Besides those, RapiD also does two extra checks:
 
@@ -100,4 +100,12 @@ Excessive nodes around connections: some AI-generated roads could be too detaile
 
 Short roads: some AI-generated roads are shorter than 20 meters. In reality, some of them don’t serve a practical purpose for people, and some of them need to be extended to reach a house or another road. So we added this check to flag these candidates for extra manual edits.
 
-To understand how these validation checks work in practice, please refer to our training document.
+To understand how these validation checks work in practice, please refer to [our training document](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/wiki#validation-checks).
+
+**13. When mapping a task from Tasking Manager, why do I still see AI-generated roads outside the task polygon boundary?**
+
+When the task boundary is an arbitrary multipolygon instead of a rectangle, our road-cropping logic may not crop a road that's outside the scope of the task but inside the bounding box of the multipolygon - see example below from [this issue](https://github.com/facebookincubator/RapiD/issues/21).
+
+![image](https://user-images.githubusercontent.com/5821688/63205324-5e0d2e80-c0d5-11e9-91f1-d3b4a68dfbc8.png)
+
+This is because we currently use the overall bounding box of the task for cropping roads. Supporting arbitrary multipolygon shape is more computationally intensive and may incur longer latency from our backend service, so we choose to trade off road cropping accuracy for better performance of the tool. We think this is fine in general since mappers always have the option of not adding the roads outside the task boundaries. But **heads up to project managers on HOT TM**: if your project has tasks of arbitrary multipolygon shapes, you may want to remind the team about only mapping inside task boundaries.
