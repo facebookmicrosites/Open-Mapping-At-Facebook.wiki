@@ -15,5 +15,5 @@
 | Egypt         | 08/30/2019   |
 | Vietnam       | 08/30/2019   |
 | Kenya         | 08/30/2019   |
-| DRC           | 09/21/2019   |
+| Democratic Republic of Congo           | 09/21/2019   |
 | Zambia        | 09/21/2019   |
