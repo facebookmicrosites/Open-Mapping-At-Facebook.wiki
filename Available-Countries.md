@@ -17,3 +17,4 @@
 | Kenya         | 08/30/2019   |
 | Democratic Republic of Congo           | 09/21/2019   |
 | Zambia        | 09/21/2019   |
+| Turkey        | 09/27/2019   |
