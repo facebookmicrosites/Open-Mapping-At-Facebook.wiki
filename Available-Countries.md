@@ -1,6 +1,6 @@
 [Map of current coverage](https://l.workplace.com/l.php?u=https%3A%2F%2Fgithub.com%2Ffacebookmicrosites%2FOpen-Mapping-At-Facebook%2Fblob%2Fmaster%2Fdata%2Frapid_realeases.geojson&h=AT1VMB9gD52LXQH163M-Eo4gublJQ8GyJt_RcUvEp3Tm8jvOYvq1iauG1G7ORkY6WKKg0fPrF6KcR0hzahEF05BTpzuZMc6rexNrcScxnlQoWU2W8WZYFPc6_8o8ipr9Ews3Ubs3wCz7gnQxEZTmVDFeQmjXYU3otlUY5Q)
 
-Please note: Country exports contain only the AI predicted roads that are missing from OpenStreetMap. Data is provided in GeoPackage format compressed with gzip.
+**Please note**: Country exports contain only the AI predicted roads that are missing from OpenStreetMap. Data is provided in GeoPackage format compressed with gzip.
 
 | Name        | Release Date | Country Road Data Export |
 |-------------|----------|----------|
