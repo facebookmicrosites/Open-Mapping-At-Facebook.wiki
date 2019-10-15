@@ -1,4 +1,4 @@
-[Map of current coverage](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/data/rapid_realeases.geojson)
+[Map of current coverage](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/data/rapid_releases.geojson)
 
 **Please note**: Country exports contain only the AI predicted roads that are missing from OpenStreetMap. Data is provided in GeoPackage format compressed with gzip.
 
