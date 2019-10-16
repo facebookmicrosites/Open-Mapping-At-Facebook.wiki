@@ -7,7 +7,7 @@
 | Afghanistan   | 07/23/2019   | [AF_mapwithai_road_data.gpkg.gz](https://mapwith.ai/country_exports/AF_mapwithai_road_data.gpkg.gz)   |
 | Bangladesh    | 07/23/2019   | [BD_mapwithai_road_data.gpkg.gz](https://mapwith.ai/country_exports/BD_mapwithai_road_data.gpkg.gz)   |
 | Indonesia     | 07/23/2019   | [ID_mapwithai_road_data.gpkg.gz](https://mapwith.ai/country_exports/ID_mapwithai_road_data.gpkg.gz)   |
-| Mexico        | 07/23/2019   | [ID_mapwithai_road_data.gpkg.gz](https://mapwith.ai/country_exports/ID_mapwithai_road_data.gpkg.gz)   |
+| Mexico        | 07/23/2019   | [MX_mapwithai_road_data.gpkg.gz](https://mapwith.ai/country_exports/MX_mapwithai_road_data.gpkg.gz)   |
 | Nigeria       | 07/23/2019   | [NG_mapwithai_road_data.gpkg.gz](https://mapwith.ai/country_exports/NG_mapwithai_road_data.gpkg.gz)   |
 | Tanzania      | 07/23/2019   | [TZ_mapwithai_road_data.gpkg.gz](https://mapwith.ai/country_exports/TZ_mapwithai_road_data.gpkg.gz)   |
 | Uganda        | 07/23/2019   | [UG_mapwithai_road_data.gpkg.gz](https://mapwith.ai/country_exports/UG_mapwithai_road_data.gpkg.gz)   |
