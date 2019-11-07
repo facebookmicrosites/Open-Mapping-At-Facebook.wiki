@@ -23,6 +23,9 @@
   * [Other special features on RapiD](#other-special-features-on-rapid)
     + [Source=digitalglobe](#source-digitalglobe)
     + [Facebook's Map with AI - Maxar imagery](#facebook-s-map-with-ai---maxar-imagery)
+- [JOSM MapWithAI Plugin](#josm-mapwithai-plugin)
+  * [Installation](#installation)
+  * [Usage](#usage)
 - [For Project Managers](#for-project-managers)
   * [Add RapiD to a Tasking Manager project](#add-rapid-to-a-tasking-manager-project)
 - [Additional Resources](#additional-resources)
@@ -188,26 +191,113 @@ We have made the imagery used in the creation of this data available as a layer.
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/maxar_imagery.png)
 
 
+# JOSM MapWithAI Plugin
+
+## Installation
+### Mandatory
+1. Start JOSM
+2. Open JOSM Preferences
+3. Go to `Plugins` (the plug going into a socket)
+
+![JOSM Preferences](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin1.png)
+
+4. Search for `mapwithai` (`rapid` also works)
+5. Install the `MapWithAI` Plugin
+6. Press OK
+
+![Plugin Preferences](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin2.png)
+### Paintstyle (Plugin should automatically add and enable it)
+1. Start JOSM
+2. Open JOSM Preferences
+3. Go to `Map Settings` (the globe with a grid over it)
+4. Go to `Map Paint Styles`
+5. Add `MapWithAI` from the `Available style` list
+6. Press OK
+## Usage
+### Basic Usage
+Please note that the screen shots were taken with `Expert Mode` checked in JOSM preferences. You may not see all the actions available without that check, the missing actions may be buggy or for a niche audience.
+1. Download an area of interest (either through a tasking manager or through the standard download window)
+2. Download data from MapWithAI by going to `Data` -> `MapWithAI: Download Data` (default keyboard shortcut is `ctrl` + `r` / `cmd` + `r`, will conflict with a `LiveGPSPlugin` shortcut).
+
+![Download Data](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin3.png)
+
+3. Switch to the `MapWithAI` layer if it is not already selected
+4. Select an object or objects to add
+5. Add the object by going to `Data` -> `MapWithAI: Add selected data` (default keyboard shortcut is `shift` + `a`)
+
+![Add selected data](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin4.png)
+### Advanced Usage
+#### Preferences
+MapWithAI Preferences are currently under JOSM Preferences -> `Plugins` -> `MapWithAI`.
+
+| Preference | Explanation | Expert Mode |
+| ------ | ------ | ------ |
+| API URL | URL for MapWithAI service (if blank, resets to default) | no |
+| Automatically switch layers | if checked, when adding data switch layers automatically (default `yes`) | no |
+| Maximum features (add) | The maximum number of features that can be added from the MapWithAI Layer in one action (default `5`) | no |
+| Merge address nodes and buildings | Merges buildings added from the MapWithAI layer with building nodes (default `yes`) | no |
+| Table of replacement tags | Table of keys to replace (default is empty) | yes |
+
+The table of replacement tags tags `key` and `value` entries in the format of `key=TAG=VALUE` and `value=TAG=VALUE`, for example:
+![Add Tag](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin5.png)
+![MapWithAI Preferences](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin6.png)
+
+#### Remote control
+For current features, if JOSM is running with remote control enabled and the MapWithAI plugin is installed, you can go to http://localhost:8111/features?q=mapwithai .
+
+Remote control _only_ affects the current MapWithAI layer.
+
+* Downloading data for current layers http://localhost:8111/mapwithai
+* Setting a bbox to download data http://localhost:8111/mapwithai?bbox=longitude1,latitude1,longitude2,latitude2
+* Setting an arbitrary URL http://localhost:8111/mapwithai?url=STRING
+* Setting max objects to add in each action http://localhost:8111/mapwithai?max_obj=INT
+* Setting autoswitch layer http://localhost:8111/switch_layer=BOOLEAN
+* Setting a crop bbox http://localhost:8111/crop_bbox=longitude1,latitude1,longitude2,latitude2
+
 # For Project Managers
 
-RapiD is currently available at the [Assisted Mapping for Good Tasking Manager](https://tasks-assisted.hotosm.org/)
-
 ## Add RapiD to a Tasking Manager project
+**Note:** You must have expert mode enabled in your user profile
 
-After you create a project, you can add RapiD to the list of permitted editors:
+After you create a project, you can add RapiD as a Custom Editor:
+
+
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/project_managers1.png)
+
+Click the **Custom Editor** menu on the left pane:
+
+
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/custom_editor6.png)
+
+
+Fill out the fields for the Custom Editor:
+
+
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/custom_editor1.png)
+
+---
+1. Name - the name that will appear in the editor dropdown list
+2. Description - the description will appear below the editor drop down when a user selects the editor (note: you can use markdown to style the description)
+3. Preview - preview the description with markdown styling applied
+4. URL - the URL of the editor (`https://mapwith.ai/rapid`)
+5. Enabled - toggle to enable/disable the custom editor as an option in the permitted editor lists
+---
+
+**Bonus:** You can also supply the remote control URL for the JOSM MapWithAI Plugin (`http://localhost:8111/mapwithai`). For more info on the plugin see [JOSM MapWithAI Plugin](#josm-mapwithai-plugin).
 
 In the **Settings** menu you can add RapiD for the mapping stage and the validation stage independently:
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/project_managers2.png)
-RapiD will now appear as an option in the editor drop down list.
-![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/project_managers3.png)
+RapiD will now appear as an option in the editor drop down list and the description will appear below:
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/custom_editor5.png)
+
+
 * * *
 
 # Additional Resources
 
 * [Glossary of OSM terms](https://wiki.openstreetmap.org/wiki/Glossary)
 * [OSM Highway Tagging Wiki](https://wiki.openstreetmap.org/wiki/Key:highway)
-* ("The Maps Team at Facebook is excited to announce RapiD Editor Partner Testing" OSM diary)[https://www.openstreetmap.org/user/DrishT/diary/368711](
+* ["The Maps Team at Facebook is excited to announce RapiD Editor Partner Testing" OSM diary](https://www.openstreetmap.org/user/DrishT/diary/368711)
 * ["So how does the Facebook's AI Assisted Road Import Process work?" OSM diary](https://www.openstreetmap.org/user/Jeff%20Underwood/diary/46903)
 * [AI Assisted Road Tracing Wiki](https://wiki.openstreetmap.org/wiki/AI-Assisted_Road_Tracing)
 * [Drishtie Patel speaking at State of the Map, Detroit](https://www.youtube.com/watch?v=Pa05L_vuLZA&index=20&list=PLqjPa29lMiE08hjyWGcyNoCva4Str7XLk&t=0s&app=desktop)
