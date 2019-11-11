@@ -4,6 +4,7 @@
 - [For Mappers](#for-mappers)
   * [Accessing RapiD projects in HOT Tasking Manager](#accessing-rapid-projects-in-hot-tasking-manager)
   * [Editing in RapiD](#editing-in-rapid)
+  * [Firefox issues](#firefox-issues)
   * [Validation Checks](#validation-checks)
     + [Short road checks](#short-road-checks)
     + [Disconnected Roads](#disconnected-roads)
@@ -70,6 +71,21 @@ Additionally, we developed a style toggle to aid in the editing process. When th
 ## Validation Checks
 
 In addition to the normal validation checks now present in iD, we have added a few additional checks that are particularly useful when working with ML data.
+
+
+### Firefox issues
+Firefox blocks Facebook urls by default which may cause issues with loading RapiD data and the MapWithAI Maxar imagery. You can fix this by either setting the enhanced privacy protection from to standard
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/firefox3.png)
+
+Alternatively, you can whitelist just RapiD. Press the shield icon on the left side of the URL. A message saying enhanced tracking protection is ON for this site will appear.
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/firefox1.png)
+
+Switch to off and data should load after a refresh.
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/firefox2.png)
+
+If you still encounter issues, you may have additional adblockers interfering with the data loading.
+
+
 
 
 ### Short road checks
