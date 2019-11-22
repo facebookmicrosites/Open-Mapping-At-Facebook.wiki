@@ -1,6 +1,6 @@
 [Map of current coverage](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/data/rapid_releases.geojson)
 
-**Please note**: Country exports contain only the AI predicted roads that are missing from OpenStreetMap. Certain countries are combined to avoid ongoing border disputes. Data is provided in GeoPackage format compressed with gzip. [Data license](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/LICENSE.md)
+**Please note**: Country exports contain only the AI predicted roads that are missing from OpenStreetMap. Some countries have been combined into one dataset. Data is provided in GeoPackage format compressed with gzip. [Data license](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/LICENSE.md)
 
 | Name                             | Release Date (ISO 8601) | Imagery Source                         | Country Road Data Export                                                                                    |
 |----------------------------------|-------------------------|----------------------------------------|-------------------------------------------------------------------------------------------------------------|
