@@ -1,88 +1,137 @@
 [Map of current coverage](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/data/rapid_releases.geojson)
 
-**Please note**: Country exports contain only the AI predicted roads that are missing from OpenStreetMap. Data is provided in GeoPackage format compressed with gzip. [Data license](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/LICENSE.md)
+**Please note**: Country exports contain only the AI predicted roads that are missing from OpenStreetMap. Certain countries are combined to avoid ongoing border disputes. Data is provided in GeoPackage format compressed with gzip. [Data license](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/LICENSE.md)
 
-|Name	|Release Date (ISO 8601)	|Country Road Data Export	|
-|---	|---	|---	|
-|Afghanistan	|2019-07-23	|[AF_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/AF_mapwithai_road_data.gpkg.tar.gz)	|
-|Bangladesh	|2019-07-23	|[BD_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BD_mapwithai_road_data.gpkg.tar.gz)	|
-|Indonesia	|2019-07-23	|[ID_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/ID_mapwithai_road_data.gpkg.tar.gz)	|
-|Mexico	|2019-07-23	|[MX_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MX_mapwithai_road_data.gpkg.tar.gz)	|
-|Nigeria	|2019-07-23	|[NG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/NG_mapwithai_road_data.gpkg.tar.gz)	|
-|Tanzania	|2019-07-23	|[TZ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/TZ_mapwithai_road_data.gpkg.tar.gz)	|
-|Uganda	|2019-07-23	|[UG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/UG_mapwithai_road_data.gpkg.tar.gz)	|
-|Malaysia	|2019-07-23	|[MY_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MY_mapwithai_road_data.gpkg.tar.gz)	|
-|Philippines	|2019-07-23	|[PH_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/PH_mapwithai_road_data.gpkg.tar.gz)	|
-|USA	|2019-08-09	|[US_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/US_mapwithai_road_data.gpkg.tar.gz)	|
-|Ethiopia	|2019-08-16	|[ET_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/ET_mapwithai_road_data.gpkg.tar.gz)	|
-|Mozambique	|2019-08-16	|[MZ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MZ_mapwithai_road_data.gpkg.tar.gz)	|
-|Egypt	|2019-08-30	|[EG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/EG_mapwithai_road_data.gpkg.tar.gz)	|
-|Vietnam	|2019-08-30	|[VN_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/VN_mapwithai_road_data.gpkg.tar.gz)	|
-|Kenya	|2019-08-30	|[KE_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/KE_mapwithai_road_data.gpkg.tar.gz)	|
-|Democratic Republic of Congo	|2019-09-21	|[CD_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CD_mapwithai_road_data.gpkg.tar.gz)	|
-|Zambia	|2019-09-21	|[ZM_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/ZM_mapwithai_road_data.gpkg.tar.gz)	|
-|Turkey	|2019-09-27	|[TR_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/TR_mapwithai_road_data.gpkg.tar.gz)	|
-|Botswana	|2019-10-17	|[BW_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BW_mapwithai_road_data.gpkg.tar.gz)	|
-|Brunei	|2019-10-17	|[BN_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BN_mapwithai_road_data.gpkg.tar.gz)	|
-|eSwatini	|2019-10-17	|[SZ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SZ_mapwithai_road_data.gpkg.tar.gz)	|
-|Equatorial Guinea	|2019-10-17	|[GQ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GQ_mapwithai_road_data.gpkg.tar.gz)	|
-|French Guiana	|2019-10-17	|[GF_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GF_mapwithai_road_data.gpkg.tar.gz)	|
-|Gambia	|2019-10-17	|[GM_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GM_mapwithai_road_data.gpkg.tar.gz)	|
-|Guinea-Bissau	|2019-10-17	|[GW_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GW_mapwithai_road_data.gpkg.tar.gz)	|
-|Panama	|2019-10-17	|[PA_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/PA_mapwithai_road_data.gpkg.tar.gz)	|
-|Singapore	|2019-10-17	|[SG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SG_mapwithai_road_data.gpkg.tar.gz)	|
-|Uruguay	|2019-10-17	|[UY_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/UY_mapwithai_road_data.gpkg.tar.gz)	|
-|Antigua and Barbados	|2019-11-07	|[AG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/AG_mapwithai_road_data.gpkg.tar.gz)	|
-|Anguilla	|2019-11-07	|[AI_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/AI_mapwithai_road_data.gpkg.tar.gz)	|
-|Angola	|2019-11-07	|[AO_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/AO_mapwithai_road_data.gpkg.tar.gz)	|
-|Aruba	|2019-11-07	|[AW_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/AW_mapwithai_road_data.gpkg.tar.gz)	|
-|Barbados	|2019-11-07	|[BB_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BB_mapwithai_road_data.gpkg.tar.gz)	|
-|Burundi	|2019-11-07	|[BI_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BI_mapwithai_road_data.gpkg.tar.gz)	|
-|Benin	|2019-11-07	|[BJ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BJ_mapwithai_road_data.gpkg.tar.gz)	|
-|St-Barthélemy	|2019-11-07	|[BL_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BL_mapwithai_road_data.gpkg.tar.gz)	|
-|Bolivia	|2019-11-07	|[BO_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BO_mapwithai_road_data.gpkg.tar.gz)	|
-|Bonaire, Sint Eustatius and Saba	|2019-11-07	|[BQ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BQ_mapwithai_road_data.gpkg.tar.gz)	|
-|Bahamas	|2019-11-07	|[BS_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BS_mapwithai_road_data.gpkg.tar.gz)	|
-|Belize	|2019-11-07	|[BZ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BZ_mapwithai_road_data.gpkg.tar.gz)	|
-|Côte d'Ivoire	|2019-11-07	|[CI_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CI_mapwithai_road_data.gpkg.tar.gz)	|
-|Cameroon	|2019-11-07	|[CM_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CM_mapwithai_road_data.gpkg.tar.gz)	|
-|Costa Rica	|2019-11-07	|[CR_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CR_mapwithai_road_data.gpkg.tar.gz)	|
-|Cabo Verde	|2019-11-07	|[CV_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CV_mapwithai_road_data.gpkg.tar.gz)	|
-|Curaçao	|2019-11-07	|[CW_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CW_mapwithai_road_data.gpkg.tar.gz)	|
-|Dominica	|2019-11-07	|[DM_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/DM_mapwithai_road_data.gpkg.tar.gz)	|
-|Dominican Republic	|2019-11-07	|[DO_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/DO_mapwithai_road_data.gpkg.tar.gz)	|
-|Ecuador	|2019-11-07	|[EC_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/EC_mapwithai_road_data.gpkg.tar.gz)	|
-|Falkland Islands	|2019-11-07	|[FK_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/FK_mapwithai_road_data.gpkg.tar.gz)	|
-|Grenada	|2019-11-07	|[GD_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GD_mapwithai_road_data.gpkg.tar.gz)	|
-|Ghana	|2019-11-07	|[GH_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GH_mapwithai_road_data.gpkg.tar.gz)	|
-|Guinea	|2019-11-07	|[GN_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GN_mapwithai_road_data.gpkg.tar.gz)	|
-|Guadeloupe	|2019-11-07	|[GP_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GP_mapwithai_road_data.gpkg.tar.gz)	|
-|Guatemala	|2019-11-07	|[GT_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GT_mapwithai_road_data.gpkg.tar.gz)	|
-|Honduras	|2019-11-07	|[HN_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/HN_mapwithai_road_data.gpkg.tar.gz)	|
-|Haiti	|2019-11-07	|[HT_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/HT_mapwithai_road_data.gpkg.tar.gz)	|
-|Jamaica	|2019-11-07	|[JM_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/JM_mapwithai_road_data.gpkg.tar.gz)	|
-|St. Kitts and Nevis	|2019-11-07	|[KN_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/KN_mapwithai_road_data.gpkg.tar.gz)	|
-|Cayman Islands	|2019-11-07	|[KY_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/KY_mapwithai_road_data.gpkg.tar.gz)	|
-|Saint Lucia	|2019-11-07	|[LC_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/LC_mapwithai_road_data.gpkg.tar.gz)	|
-|Liberia	|2019-11-07	|[LR_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/LR_mapwithai_road_data.gpkg.tar.gz)	|
-|St-Martin	|2019-11-07	|[MF_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MF_mapwithai_road_data.gpkg.tar.gz)	|
-|Martinique	|2019-11-07	|[MQ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MQ_mapwithai_road_data.gpkg.tar.gz)	|
-|Montserrat	|2019-11-07	|[MS_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MS_mapwithai_road_data.gpkg.tar.gz)	|
-|Namibia	|2019-11-07	|[NA_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/NA_mapwithai_road_data.gpkg.tar.gz)	|
-|Nicaragua	|2019-11-07	|[NI_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/NI_mapwithai_road_data.gpkg.tar.gz)	|
-|Paraguay	|2019-11-07	|[PY_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/PY_mapwithai_road_data.gpkg.tar.gz)	|
-|Rwanda	|2019-11-07	|[RW_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/RW_mapwithai_road_data.gpkg.tar.gz)	|
-|Sierra Leone	|2019-11-07	|[SL_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SL_mapwithai_road_data.gpkg.tar.gz)	|
-|Senegal	|2019-11-07	|[SN_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SN_mapwithai_road_data.gpkg.tar.gz)	|
-|Somalia	|2019-11-07	|[SO_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SO_mapwithai_road_data.gpkg.tar.gz)	|
-|El Salvador	|2019-11-07	|[SV_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SV_mapwithai_road_data.gpkg.tar.gz)	|
-|Sint Maarten	|2019-11-07	|[SX_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SX_mapwithai_road_data.gpkg.tar.gz)	|
-|Turks and Caicos Islands	|2019-11-07	|[TC_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/TC_mapwithai_road_data.gpkg.tar.gz)	|
-|Togo	|2019-11-07	|[TG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/TG_mapwithai_road_data.gpkg.tar.gz)	|
-|Trinidad and Tobago	|2019-11-07	|[TT_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/TT_mapwithai_road_data.gpkg.tar.gz)	|
-|St. Vin. and Gren.	|2019-11-07	|[VC_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/VC_mapwithai_road_data.gpkg.tar.gz)	|
-|British Virgin Islands	|2019-11-07	|[VG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/VG_mapwithai_road_data.gpkg.tar.gz)	|
-|South Africa	|2019-11-07	|[ZA_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/ZA_mapwithai_road_data.gpkg.tar.gz)	|
-|Zimbabwe	|2019-11-07	|[ZW_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/ZW_mapwithai_road_data.gpkg.tar.gz)	|
-
+| Name                             | Release Date (ISO 8601) | Imagery Source                         | Country Road Data Export                                                                                    |
+|----------------------------------|-------------------------|----------------------------------------|-------------------------------------------------------------------------------------------------------------|
+| Afghanistan                      | 2019-07-23              | Facebook's Map With AI - Maxar Imagery | [AF_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/AF_mapwithai_road_data.gpkg.tar.gz) |
+| Bangladesh                       | 2019-07-23              | Facebook's Map With AI - Maxar Imagery | [BD_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BD_mapwithai_road_data.gpkg.tar.gz) |
+| Indonesia                        | 2019-07-23              | Facebook's Map With AI - Maxar Imagery | [ID_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/ID_mapwithai_road_data.gpkg.tar.gz) |
+| Mexico                           | 2019-07-23              | Facebook's Map With AI - Maxar Imagery | [MX_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MX_mapwithai_road_data.gpkg.tar.gz) |
+| Nigeria                          | 2019-07-23              | Facebook's Map With AI - Maxar Imagery | [NG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/NG_mapwithai_road_data.gpkg.tar.gz) |
+| Tanzania                         | 2019-07-23              | Facebook's Map With AI - Maxar Imagery | [TZ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/TZ_mapwithai_road_data.gpkg.tar.gz) |
+| Uganda                           | 2019-07-23              | Facebook's Map With AI - Maxar Imagery | [UG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/UG_mapwithai_road_data.gpkg.tar.gz) |
+| Malaysia                         | 2019-07-23              | Facebook's Map With AI - Maxar Imagery | [MY_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MY_mapwithai_road_data.gpkg.tar.gz) |
+| Philippines                      | 2019-07-23              | Facebook's Map With AI - Maxar Imagery | [PH_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/PH_mapwithai_road_data.gpkg.tar.gz) |
+| USA                              | 2019-08-09              | Facebook's Map With AI - Maxar Imagery | [US_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/US_mapwithai_road_data.gpkg.tar.gz) |
+| Ethiopia                         | 2019-08-16              | Facebook's Map With AI - Maxar Imagery | [ET_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/ET_mapwithai_road_data.gpkg.tar.gz) |
+| Mozambique                       | 2019-08-16              | Facebook's Map With AI - Maxar Imagery | [MZ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MZ_mapwithai_road_data.gpkg.tar.gz) |
+| Egypt                            | 2019-08-30              | Facebook's Map With AI - Maxar Imagery | [EG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/EG_mapwithai_road_data.gpkg.tar.gz) |
+| Vietnam                          | 2019-08-30              | Facebook's Map With AI - Maxar Imagery | [VN_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/VN_mapwithai_road_data.gpkg.tar.gz) |
+| Kenya                            | 2019-08-30              | Facebook's Map With AI - Maxar Imagery | [KE_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/KE_mapwithai_road_data.gpkg.tar.gz) |
+| Democratic Republic of Congo     | 2019-09-21              | Facebook's Map With AI - Maxar Imagery | [CD_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CD_mapwithai_road_data.gpkg.tar.gz) |
+| Zambia                           | 2019-09-21              | Facebook's Map With AI - Maxar Imagery | [ZM_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/ZM_mapwithai_road_data.gpkg.tar.gz) |
+| Turkey                           | 2019-09-27              | Facebook's Map With AI - Maxar Imagery | [TR_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/TR_mapwithai_road_data.gpkg.tar.gz) |
+| Botswana                         | 2019-10-17              | Facebook's Map With AI - Maxar Imagery | [BW_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BW_mapwithai_road_data.gpkg.tar.gz) |
+| Brunei                           | 2019-10-17              | Facebook's Map With AI - Maxar Imagery | [BN_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BN_mapwithai_road_data.gpkg.tar.gz) |
+| eSwatini                         | 2019-10-17              | Facebook's Map With AI - Maxar Imagery | [SZ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SZ_mapwithai_road_data.gpkg.tar.gz) |
+| Equatorial Guinea                | 2019-10-17              | Facebook's Map With AI - Maxar Imagery | [GQ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GQ_mapwithai_road_data.gpkg.tar.gz) |
+| French Guiana                    | 2019-10-17              | Facebook's Map With AI - Maxar Imagery | [GF_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GF_mapwithai_road_data.gpkg.tar.gz) |
+| Gambia                           | 2019-10-17              | Facebook's Map With AI - Maxar Imagery | [GM_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GM_mapwithai_road_data.gpkg.tar.gz) |
+| Guinea-Bissau                    | 2019-10-17              | Facebook's Map With AI - Maxar Imagery | [GW_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GW_mapwithai_road_data.gpkg.tar.gz) |
+| Panama                           | 2019-10-17              | Facebook's Map With AI - Maxar Imagery | [PA_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/PA_mapwithai_road_data.gpkg.tar.gz) |
+| Singapore                        | 2019-10-17              | Facebook's Map With AI - Maxar Imagery | [SG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SG_mapwithai_road_data.gpkg.tar.gz) |
+| Uruguay                          | 2019-10-17              | Facebook's Map With AI - Maxar Imagery | [UY_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/UY_mapwithai_road_data.gpkg.tar.gz) |
+| Antigua and Barbados             | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [AG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/AG_mapwithai_road_data.gpkg.tar.gz) |
+| Anguilla                         | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [AI_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/AI_mapwithai_road_data.gpkg.tar.gz) |
+| Angola                           | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [AO_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/AO_mapwithai_road_data.gpkg.tar.gz) |
+| Aruba                            | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [AW_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/AW_mapwithai_road_data.gpkg.tar.gz) |
+| Barbados                         | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [BB_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BB_mapwithai_road_data.gpkg.tar.gz) |
+| Burundi                          | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [BI_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BI_mapwithai_road_data.gpkg.tar.gz) |
+| Benin                            | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [BJ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BJ_mapwithai_road_data.gpkg.tar.gz) |
+| St-Barthélemy                    | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [BL_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BL_mapwithai_road_data.gpkg.tar.gz) |
+| Bolivia                          | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [BO_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BO_mapwithai_road_data.gpkg.tar.gz) |
+| Bonaire, Sint Eustatius and Saba | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [BQ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BQ_mapwithai_road_data.gpkg.tar.gz) |
+| Bahamas                          | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [BS_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BS_mapwithai_road_data.gpkg.tar.gz) |
+| Belize                           | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [BZ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BZ_mapwithai_road_data.gpkg.tar.gz) |
+| Côte d'Ivoire                    | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [CI_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CI_mapwithai_road_data.gpkg.tar.gz) |
+| Cameroon                         | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [CM_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CM_mapwithai_road_data.gpkg.tar.gz) |
+| Costa Rica                       | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [CR_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CR_mapwithai_road_data.gpkg.tar.gz) |
+| Cabo Verde                       | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [CV_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CV_mapwithai_road_data.gpkg.tar.gz) |
+| Curaçao                          | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [CW_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CW_mapwithai_road_data.gpkg.tar.gz) |
+| Dominica                         | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [DM_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/DM_mapwithai_road_data.gpkg.tar.gz) |
+| Dominican Republic               | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [DO_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/DO_mapwithai_road_data.gpkg.tar.gz) |
+| Ecuador                          | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [EC_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/EC_mapwithai_road_data.gpkg.tar.gz) |
+| Falkland Islands                 | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [FK_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/FK_mapwithai_road_data.gpkg.tar.gz) |
+| Grenada                          | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [GD_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GD_mapwithai_road_data.gpkg.tar.gz) |
+| Ghana                            | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [GH_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GH_mapwithai_road_data.gpkg.tar.gz) |
+| Guinea                           | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [GN_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GN_mapwithai_road_data.gpkg.tar.gz) |
+| Guadeloupe                       | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [GP_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GP_mapwithai_road_data.gpkg.tar.gz) |
+| Guatemala                        | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [GT_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GT_mapwithai_road_data.gpkg.tar.gz) |
+| Honduras                         | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [HN_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/HN_mapwithai_road_data.gpkg.tar.gz) |
+| Haiti                            | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [HT_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/HT_mapwithai_road_data.gpkg.tar.gz) |
+| Jamaica                          | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [JM_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/JM_mapwithai_road_data.gpkg.tar.gz) |
+| St. Kitts and Nevis              | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [KN_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/KN_mapwithai_road_data.gpkg.tar.gz) |
+| Cayman Islands                   | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [KY_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/KY_mapwithai_road_data.gpkg.tar.gz) |
+| Saint Lucia                      | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [LC_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/LC_mapwithai_road_data.gpkg.tar.gz) |
+| Liberia                          | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [LR_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/LR_mapwithai_road_data.gpkg.tar.gz) |
+| St-Martin                        | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [MF_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MF_mapwithai_road_data.gpkg.tar.gz) |
+| Martinique                       | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [MQ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MQ_mapwithai_road_data.gpkg.tar.gz) |
+| Montserrat                       | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [MS_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MS_mapwithai_road_data.gpkg.tar.gz) |
+| Namibia                          | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [NA_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/NA_mapwithai_road_data.gpkg.tar.gz) |
+| Nicaragua                        | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [NI_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/NI_mapwithai_road_data.gpkg.tar.gz) |
+| Paraguay                         | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [PY_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/PY_mapwithai_road_data.gpkg.tar.gz) |
+| Rwanda                           | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [RW_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/RW_mapwithai_road_data.gpkg.tar.gz) |
+| Sierra Leone                     | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [SL_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SL_mapwithai_road_data.gpkg.tar.gz) |
+| Senegal                          | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [SN_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SN_mapwithai_road_data.gpkg.tar.gz) |
+| Somalia                          | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [SO_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SO_mapwithai_road_data.gpkg.tar.gz) |
+| El Salvador                      | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [SV_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SV_mapwithai_road_data.gpkg.tar.gz) |
+| Sint Maarten                     | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [SX_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SX_mapwithai_road_data.gpkg.tar.gz) |
+| Turks and Caicos Islands         | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [TC_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/TC_mapwithai_road_data.gpkg.tar.gz) |
+| Togo                             | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [TG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/TG_mapwithai_road_data.gpkg.tar.gz) |
+| Trinidad and Tobago              | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [TT_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/TT_mapwithai_road_data.gpkg.tar.gz) |
+| St. Vin. and Gren.               | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [VC_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/VC_mapwithai_road_data.gpkg.tar.gz) |
+| British Virgin Islands           | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [VG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/VG_mapwithai_road_data.gpkg.tar.gz) |
+| South Africa                     | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [ZA_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/ZA_mapwithai_road_data.gpkg.tar.gz) |
+| Zimbabwe                         | 2019-11-07              | Facebook's Map With AI - Maxar Imagery | [ZW_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/ZW_mapwithai_road_data.gpkg.tar.gz) |
+| Albania                  | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [AL_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/AL_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Algeria                  | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [DZ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/DZ_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Argentina                | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [AR_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/AR_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Bhutan                   | 2019-11-21 | Maxar Premium                          | [BT_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BT_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Bosnia and Herzegovina   | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [BA_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BA_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Brazil                   | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [BR_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BR_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Bulgaria                 | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [BG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BG_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Burkina Faso             | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [BF_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/BF_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Cambodia                 | 2019-11-21 | Maxar Premium                          | [KH_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/KH_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Central African Republic | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [CF_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CF_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Chad                     | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [TD_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/TD_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Chile                    | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [CL_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CL_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Colombia                 | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [CO_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CO_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Congo                    | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [CG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CG_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Croatia                  | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [HR_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/HR_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Cuba                     | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [CU_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/CU_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Djibouti                 | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [DJ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/DJ_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Eritrea                  | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [ER_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/ER_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Gabon                    | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [GA_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GA_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Greece                   | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [GR_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GR_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Guyana                   | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [GY_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GY_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Hungary                  | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [HU_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/HU_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| India                    | 2019-11-21 | Maxar Premium                          | [IN_PK_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/IN_PK_mapwithai_road_data.gpkg.tar.gz) |   |   |   |
+| Laos                     | 2019-11-21 | Maxar Premium                          | [LA_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/LA_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Lesotho                  | 2019-11-21 | Maxar Premium                          | [LS_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/LS_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Libya                    | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [LY_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/LY_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Madagascar               | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [MG_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MG_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Malawi                   | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [MW_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MW_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Mali                     | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [ML_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/ML_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Mauritania               | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [MR_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MR_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Moldova                  | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [MD_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MD_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Montenegro               | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [ME_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/ME_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Morocco                  | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [MA_EH_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MA_EH_mapwithai_road_data.gpkg.tar.gz) |   |   |   |
+| Myanmar                  | 2019-11-21 | Maxar Premium                          | [MM_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MM_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Nepal                    | 2019-11-21 | Maxar Premium                          | [NP_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/NP_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Niger                    | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [NE_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/NE_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| North Macedonia          | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [MK_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MK_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Pakistan                 | 2019-11-21 | Maxar Premium                          | [IN_PK_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/IN_PK_mapwithai_road_data.gpkg.tar.gz) |   |   |   |
+| Peru                     | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [PE_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/PE_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Romania                  | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [RO_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/RO_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| São Tomé and Principe    | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [ST_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/ST_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Serbia                   | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [RS_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/RS_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| South Sudan              | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [SS_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SS_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Sri Lanka                | 2019-11-21 | Maxar Premium                          | [LK_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/LK_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Sudan                    | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [SD_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SD_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Suriname                 | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [SR_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/SR_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Timor-Leste              | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [TL_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/TL_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Tunisia                  | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [TN_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/TN_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Venezuela                | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [VE_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/VE_mapwithai_road_data.gpkg.tar.gz)       |   |   |   |
+| Western Sahara           | 2019-11-21 | Facebook's Map With AI - Maxar Imagery | [MA_EH_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/MA_EH_mapwithai_road_data.gpkg.tar.gz) |   |   |   |
 
