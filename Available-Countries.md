@@ -157,7 +157,7 @@
 | French Polynesia               | 2019-12-30 | Maxar Premium                          | [PF_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/PF_mapwithai_road_data.gpkg.tar.gz)                   |
 | Georgia                        | 2019-12-30 | Maxar Premium                          | [GE_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GE_mapwithai_road_data.gpkg.tar.gz)                   |
 | Germany                        | 2019-12-30 | Maxar Premium                          | [DE_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/DE_mapwithai_road_data.gpkg.tar.gz)                   |
-| Guam                           | 2019-12-30 | Maxar Premium                          | [GU_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/GU_mapwithai_road_data.gpkg.tar.gz)                   |
+| Guam                           | 2019-12-30 | Maxar Premium                          | [US_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/US_mapwithai_road_data.gpkg.tar.gz)                   |
 | Iceland                        | 2019-12-30 | Maxar Premium                          | [IS_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/IS_mapwithai_road_data.gpkg.tar.gz)                   |
 | Iraq                           | 2019-12-30 | Maxar Premium                          | [IQ_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/IQ_mapwithai_road_data.gpkg.tar.gz)                   |
 | Ireland                        | 2019-12-30 | Maxar Premium                          | [IE_mapwithai_road_data.gpkg.tar.gz](https://mapwith.ai/country_exports/IE_mapwithai_road_data.gpkg.tar.gz)                   |
