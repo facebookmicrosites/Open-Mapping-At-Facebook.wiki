@@ -174,7 +174,7 @@ Wide roads may cause data errors such as circles or false connections between pa
 
 ### Suggested Road type Tagging
 
-Automated road type tagging is still a work in progress. We are actively working to improve our predictions for it though.
+Automated road type tagging is still a work in progress. We are actively working to improve our predictions for it, but always be sure to evaluate and change road types as needed.
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/road_tagging.png)
 
 ## Other special features on RapiD
