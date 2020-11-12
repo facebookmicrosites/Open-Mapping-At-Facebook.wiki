@@ -4,7 +4,7 @@
 - [For Mappers](#for-mappers)
   * [Accessing RapiD projects in HOT Tasking Manager](#accessing-rapid-projects-in-hot-tasking-manager)
   * [Editing in RapiD](#editing-in-rapid)
-  * [Editing ESRI Data in RapiD](#editing-esri-data-in-rapid)
+  * [Editing ESRI Data in RapiD/JOSM](#editing-esri-data-in-rapidjosm)
   * [Validation Checks](#validation-checks)
     + [Short road checks](#short-road-checks)
     + [Disconnected Roads](#disconnected-roads)
