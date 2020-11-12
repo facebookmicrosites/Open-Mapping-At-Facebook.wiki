@@ -4,6 +4,7 @@
 - [For Mappers](#for-mappers)
   * [Accessing RapiD projects in HOT Tasking Manager](#accessing-rapid-projects-in-hot-tasking-manager)
   * [Editing in RapiD](#editing-in-rapid)
+  * [Editing ESRI Data in RapiD](#editing-esri-data-in-rapid)
   * [Validation Checks](#validation-checks)
     + [Short road checks](#short-road-checks)
     + [Disconnected Roads](#disconnected-roads)
@@ -67,6 +68,23 @@ With the hotkey “Shift + R” the RapiD Assist layer can be turned off and “
 
 Additionally, we developed a style toggle to aid in the editing process. When the hotkey “G” is pressed, any modified part of a pre-existing road will turn green. This will also highlight any newly added roads (through either manual editing or the magenta layer) as green.
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/edited_roads_hotkey.gif)
+
+
+## Editing Esri Data in RapiD/JOSM
+
+RapiD and JOSM now includes Open data sets from Esri's ArcGIS API! right now, only two data types are supported: Buildings and Address Points. 
+
+The RapiD UI has been updated to include all these different datasets, which you can 'opt in' to viewing/editing just like any other RapiD feature. Note: These features are not necessarily AI-derived, and could come from a variety of different authoritative sources / methods. 
+
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/esri_bldgs_addrs.gif)
+
+Once added to the map, these features can be used just like other RapiD features. In particular, the address point data can be merged any existing buildings that may be part of the map. 
+
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/esri-hover.png)
+Notice also that there is a lot of tagging data- RapiD has been updated to show tags when hovering over a feature. This makes it easier to scan a dataset- just pass the mouse over the features and watch the sidebar. 
+### For More Information about Esri Data in RapiD/JOSM: 
+* The [Esri Announcement](https://www.esri.com/arcgis-blog/products/arcgis-living-atlas/mapping/arcgis-data-support-in-osm-editors/) and the [Facebook Announcement](https://tech.fb.com/osm-ready-data-sets/) of this collaboration. 
+* The OSM Wiki Entry for these [ArcGIS Datasets](https://wiki.openstreetmap.org/wiki/Esri/ArcGIS_Datasets)- if you're curious to find out more about the individual data sets available.
 ## Validation Checks
 
 In addition to the normal validation checks now present in iD, we have added a few additional checks that are particularly useful when working with ML data.
