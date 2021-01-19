@@ -74,7 +74,7 @@ The quality of the mapping contributions is a major priority; this is why we hav
 
 **7. Will you offer JOSM support?**
 
-We are considering supporting JOSM in the future, but for now are focusing on improving RapiD.
+Yes, we have a JOSM plugin! https://github.com/KaartGroup/JOSM_MapWIthAI_plugin
 
 **8. Have you addressed imagery offsets?**
 
