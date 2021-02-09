@@ -241,7 +241,7 @@ Please note that the screen shots were taken with `Expert Mode` checked in JOSM 
 #### Preferences
 MapWithAI Preferences are currently under JOSM Preferences -> `MapWithAI Preferences`.
 
-**Servers**: contains available datasets for mapping using the plugin. When selected a bounding box shows the dataset extents.
+**Servers**: contains available datasets for mapping using the plugin. When a datasets is selected, a bounding box will show the extent on a map.
 ![Servers tab](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin7.png)
 
 Select a dataset and click activate to make it available when mapping.
