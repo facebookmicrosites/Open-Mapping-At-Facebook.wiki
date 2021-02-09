@@ -42,9 +42,11 @@ https://tasks-assisted.hotosm.org/
 Find a project marked with RapiD in the name to start mapping. 
 
 Once inside the project, either first select a task and then click **Map a Task** or simply click **Map a Task** to select a random task:
+
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_workflow1.png)
 
 Select **RapiD** from the editor dropdown and click **Start Editor**:
+
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_workflow3.png)
 
 ## Editing in RapiD
@@ -240,14 +242,14 @@ Please note that the screen shots were taken with `Expert Mode` checked in JOSM 
 #### Preferences
 MapWithAI Preferences are currently under JOSM Preferences -> `MapWithAI Preferences`.
 
-The Servers tab contains available datasets for mapping using the plugin. When selected a bounding box shows the dataset extents.
+**Servers**: contains available datasets for mapping using the plugin. When selected a bounding box shows the dataset extents.
 ![Servers tab](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin7.png)
 
-Select a dataset and click activate to make it available.
+Select a dataset and click activate to make it available when mapping.
 ![activate dataset](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin8.png)
 ![added dataset](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin9.png)
 
-
+**Settings**
 | Preference | Explanation | Expert Mode |
 | ------ | ------ | ------ |
 | Automatically switch layers | if checked, when adding data switch layers automatically (default `yes`) | no |
