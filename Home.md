@@ -36,8 +36,7 @@
 
 ## Accessing RapiD projects in HOT Tasking Manager
 
-HOT has set up a special instance of the tasking manager to test out AI assisted features. Visit the link below to access it. 
-https://tasks-assisted.hotosm.org/
+RapiD can now be added to any HOT Tasking Manager project. Many projects may have it enabled or try following this link to find those with mapwithai in the description. https://tasks.hotosm.org/explore?text=mapwithai
 
 Find a project marked with RapiD in the name to start mapping. 
 
