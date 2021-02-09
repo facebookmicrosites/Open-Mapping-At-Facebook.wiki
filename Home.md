@@ -297,9 +297,8 @@ Fill out the fields for the Custom Editor:
 ---
 1. Name - the name that will appear in the editor dropdown list
 2. Description - the description will appear below the editor drop down when a user selects the editor (note: you can use markdown to style the description)
-3. Preview - preview the description with markdown styling applied
-4. URL - the URL of the editor (`https://mapwith.ai/rapid`)
-5. Enabled - toggle to enable/disable the custom editor as an option in the permitted editor lists
+3. URL - the URL of the editor (`https://mapwith.ai/rapid`)
+4. Enabled - toggle to enable/disable the custom editor as an option in the permitted editor lists
 ---
 
 **Bonus:** You can also supply the remote control URL for the JOSM MapWithAI Plugin (`http://localhost:8111/mapwithai`). For more info on the plugin see [JOSM MapWithAI Plugin](#josm-mapwithai-plugin).
