@@ -41,11 +41,8 @@ https://tasks-assisted.hotosm.org/
 
 Find a project marked with RapiD in the name to start mapping. 
 
-Once inside the project select the **Map** tab from the project page and use either option to select a task:
+Once inside the project, either first select a task and then click **Map a Task** or simply click **Map a Task** to select a random task:
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_workflow1.png)
-
-Click **Start Mapping**:
-![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_workflow2.png)
 
 Select **RapiD** from the editor dropdown and click **Start Editor**:
 ![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/tm_workflow3.png)
@@ -197,15 +194,10 @@ Automated road type tagging is still a work in progress. We are actively working
 
 ## Other special features on RapiD
 
-### Source=digitalglobe
+### Source=maxar
 
-We automatically add source=digitalglobe to all of the RapiD assisted roads and disable the deletion of the tag.
-![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/source_dg.png)
-
-### Facebook's Map with AI - Maxar imagery
-
-We have made the imagery used in the creation of this data available as a layer. This will be your best starting point when mapping but, as always, you may need to toggle through multiple imagery sources to create the best data.
-![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/maxar_imagery.png)
+We automatically add source=maxar to all of the RapiD assisted roads. Older versions of the data used source=digitalglobe.
+![](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/source_maxar.png)
 
 
 # JOSM MapWithAI Plugin
@@ -214,7 +206,7 @@ We have made the imagery used in the creation of this data available as a layer.
 ### Mandatory
 1. Start JOSM
 2. Open JOSM Preferences
-3. Go to `Plugins` (the plug going into a socket)
+3. Go to `Plugins`
 
 ![JOSM Preferences](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin1.png)
 
@@ -230,29 +222,38 @@ We have made the imagery used in the creation of this data available as a layer.
 4. Go to `Map Paint Styles`
 5. Add `MapWithAI` from the `Available style` list
 6. Press OK
+
 ## Usage
 ### Basic Usage
 Please note that the screen shots were taken with `Expert Mode` checked in JOSM preferences. You may not see all the actions available without that check, the missing actions may be buggy or for a niche audience.
 1. Download an area of interest (either through a tasking manager or through the standard download window)
-2. Download data from MapWithAI by going to `Data` -> `MapWithAI: Download Data` (default keyboard shortcut is `ctrl` + `r` / `cmd` + `r`, will conflict with a `LiveGPSPlugin` shortcut).
+2. Download data from MapWithAI by going to `Data` -> `MapWithAI` -> `MapWithAI: Download Data` (default keyboard shortcut is `ctrl` + `r` / `cmd` + `r`, will conflict with a `LiveGPSPlugin` shortcut).
 
 ![Download Data](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin3.png)
 
 3. Switch to the `MapWithAI` layer if it is not already selected
 4. Select an object or objects to add
-5. Add the object by going to `Data` -> `MapWithAI: Add selected data` (default keyboard shortcut is `shift` + `a`)
+5. Add the object by going to `Data` -> `MapWithAI` -> `MapWithAI: Add selected data` (default keyboard shortcut is `shift` + `a`)
 
 ![Add selected data](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin4.png)
 ### Advanced Usage
 #### Preferences
-MapWithAI Preferences are currently under JOSM Preferences -> `Plugins` -> `MapWithAI`.
+MapWithAI Preferences are currently under JOSM Preferences -> `MapWithAI Preferences`.
+
+The Servers tab contains available datasets for mapping using the plugin. When selected a bounding box shows the dataset extents.
+![Servers tab](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin7.png)
+
+Select a dataset and click activate to make it available.
+![activate dataset](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin8.png)
+![added dataset](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/blob/master/assets/josm_plugin9.png)
+
 
 | Preference | Explanation | Expert Mode |
 | ------ | ------ | ------ |
-| API URL | URL for MapWithAI service (if blank, resets to default) | no |
 | Automatically switch layers | if checked, when adding data switch layers automatically (default `yes`) | no |
 | Maximum features (add) | The maximum number of features that can be added from the MapWithAI Layer in one action (default `5`) | no |
 | Merge address nodes and buildings | Merges buildings added from the MapWithAI layer with building nodes (default `yes`) | no |
+| Show Preview DataSets | Allows for viewing upcoming ArcGIS Online datasets | no |
 | Table of replacement tags | Table of keys to replace (default is empty) | yes |
 
 The table of replacement tags tags `key` and `value` entries in the format of `key=TAG=VALUE` and `value=TAG=VALUE`, for example:
