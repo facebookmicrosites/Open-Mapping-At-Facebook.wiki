@@ -16,8 +16,7 @@
 |   Gwendolyn     |   VLD082                          |   Mapper     |   https://www.openstreetmap.org/user/VLD082                              |
 |   Julia         |   VLD083                          |   Mapper     |   https://www.openstreetmap.org/user/VLD083                              |
 |   Joshua        |   VLD085                          |   Mapper     |   https://www.openstreetmap.org/user/VLD085                              |
-|   Hector        |   VLD087                          |   Mapper     |   https://www.openstreetmap.org/user/VLD087                              |
-|   Steve         |   VLD089                          |   Mapper     |   https://www.openstreetmap.org/user/VLD089                              |
+|   Hector        |   VLD087                          |   Mapper     |   https://www.openstreetmap.org/user/VLD087                                              |
 |   Je-Ni         |   VLD093                          |   Mapper     |   https://www.openstreetmap.org/user/VLD093                              |
 |   Amin          |   VLD094                          |   Mapper     |   https://www.openstreetmap.org/user/VLD094                              |
 |   Kayla         |   VLD096                          |   Mapper     |   https://www.openstreetmap.org/user/VLD096                              |
@@ -263,3 +262,4 @@
 | Harish    | VLD242                         | https://www.openstreetmap.org/user/VLD242                           |
 | Moumita   | VLD243                         | https://www.openstreetmap.org/user/VLD243                           |
 | Nagaraju  | VLD244                         | https://www.openstreetmap.org/user/VLD244                           |
+| Steve         |   VLD089                               |   https://www.openstreetmap.org/user/VLD089              
