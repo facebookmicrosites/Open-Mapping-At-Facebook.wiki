@@ -73,7 +73,6 @@
 |   Matt          |   VLD170                          |   Mapper     |   https://www.openstreetmap.org/user/VLD170                              |
 |   Robert        |   VLD171                          |   Mapper     |   https://www.openstreetmap.org/user/VLD171                              |
 |   Irah          |   VLD172                          |   Mapper     |   https://www.openstreetmap.org/user/VLD172                              |
-|   Jackson       |   VLD173                          |   Mapper     |   https://www.openstreetmap.org/user/VLD173                              |
 |   Abigail       |   VLD174                          |   Mapper     |   https://www.openstreetmap.org/user/VLD174                              |
 |   Shradha       |   VLD200                          |   Team Lead  |   https://www.openstreetmap.org/user/VLD200                              |
 |   Mourya        |   VLD201                          |   Validator  |   https://www.openstreetmap.org/user/VLD201                              |
@@ -262,4 +261,5 @@
 | Harish    | VLD242                         | https://www.openstreetmap.org/user/VLD242                           |
 | Moumita   | VLD243                         | https://www.openstreetmap.org/user/VLD243                           |
 | Nagaraju  | VLD244                         | https://www.openstreetmap.org/user/VLD244                           |
-| Steve         |   VLD089                               |   https://www.openstreetmap.org/user/VLD089              
+| Steve         |   VLD089                               |   https://www.openstreetmap.org/user/VLD089      
+|   Jackson       |   VLD173                          |   https://www.openstreetmap.org/user/VLD173                                      
