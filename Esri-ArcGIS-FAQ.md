@@ -18,7 +18,7 @@ We have an [Esri-specific section](https://github.com/facebookmicrosites/Open-Ma
 
 ### *What kind of data is there?*
 
-For right now, the data includes millions of address points and buildings around the United States, spread out among a dozen different data sets.  More datasets are under review and we expect them to be included soon. 
+For right now, the data includes millions of address points and buildings around the United States, spread out among over a hundred different data sets.  More datasets are under review and we expect them to be included soon. 
 
 ### *Where does the data come from?*
 
