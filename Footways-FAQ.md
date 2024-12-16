@@ -22,3 +22,40 @@ A list of the data sources, licensing, and attribution that contribute to the OM
 
 Please email osm@meta.com directly with any questions you have related to the OMD layer. 
 
+## Attribution and License
+
+The Open Map Data comes from a variety of sources. All carry permissive open licenses. Some have special terms or require attribution. These terms are outlined below.
+
+- **Austin Communications and Technology Department Footway Centerlines**
+
+  Displayed on Rapid as: `source:City of Austin TX Open Portal Data`
+
+  License: _Unless otherwise noted in metadata, data sets available from Data.AustinTexas.gov are in the public domain._
+
+- **Boston BDPA Footway Centerlines**
+
+  Displayed on Rapid as: Analyze Boston city of Boston Open Data Hub
+
+  License: _Open Data Commons Public Domain Dedication and License (PDDL)._
+
+- **Delaware Valley Regional Planning Commission Philadelphia Footway Centerlines**
+
+  Displayed on Rapid as: `source:DVRPC Open GIS Data`
+
+  License: _This data is made available for planning purposes only by the Delaware Valley Regional Planning Commission (DVRPC) as a public service and is provided AS IS for you to use at your own risk._
+
+  Attribution: Please credit DVRPC as the source when using this data. 
+
+- **Denver DRCOG Planimetrics Footway Centerlines**
+
+  Displayed on Rapid as: `source:Denver Open Data Catalog`
+
+  License: _[Creative Commons Attribution 3.0](https://creativecommons.org/licenses/by/3.0/) license (CC BY 3.0)._
+
+  Attribution: Please credit the "City of Denver Open Data Catalog" and clearly indicate the license terms of this work (CC BY 3.0). Where possible, “City of Denver Open Data Catalog” should be hyperlinked to http://data.denvergov.org/ and “CC BY 3.0” should be hyperlinked to <http://creativecommons.org/licenses/by/3.0/>.
+
+- **Salt Lake City Open Data Footway Centerlines**
+
+  Displayed on Rapid as: `source:Salt Lake City GIS Open Data`
+
+  License: _Unless otherwise noted in metadata, data sets available from “Salt Lake City GIS Open Data” are in the public domain._
