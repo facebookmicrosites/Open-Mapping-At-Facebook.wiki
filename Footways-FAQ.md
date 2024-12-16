@@ -15,7 +15,7 @@ Meta regularly updates the OMD layer every 2 weeks by conflating it with new and
 
 **4. What license or attribution is the data under?**
 
-A list of the data sources, licensing, and attribution that contribute to the OMD layer can be found here.
+A list of the data sources, licensing, and attribution that contribute to the OMD layer can be found [below](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook/wiki/Footways-FAQ#attribution-and-license).
 
 
 **5. Where can I ask questions related to the OMD data? **
